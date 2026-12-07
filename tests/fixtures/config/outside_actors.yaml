@@ -1,0 +1,16 @@
+us:
+  name: United States
+  profile: Superpower ally of Israel with levers over every party.
+  posture: default
+  postures:
+    default: Backs Israel and prefers quiet.
+    pressure_for_deal: Presses every party hard toward a deal.
+  can_propose: [pressure_for_deal]
+  armed: false
+hezbollah:
+  name: Hezbollah
+  profile: Armed Lebanese movement allied with Iran.
+  posture: default
+  postures:
+    default: Deterred and rebuilding.
+  armed: true

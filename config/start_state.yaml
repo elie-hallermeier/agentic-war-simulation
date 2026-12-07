@@ -1,0 +1,438 @@
+as_of: 2026-12-05
+start_date: 2026-12-07
+books:
+  israel:
+    forces_active:
+      value: 169500
+      source: IISS, The Military Balance 2025 (169,500 active, 465,000 reservists), via Al-Monitor, May 2025, https://www.al-monitor.com/originals/2025/05/israel-plans-gaza-conquest-how-strong-its-army
+    forces_mobilized:
+      value: 60000
+      source: Ynet, IDF plan to keep 60,000 reservists on duty at all times in 2026, https://www.ynetnews.com/article/bygueptlwx;
+        Times of Israel, March 2026, about 50,000 on duty before the Iran-war call-up of 100,000, https://www.timesofisrael.com/liveblog_entry/idf-mobilizes-100000-reservists-amid-war-with-iran/
+    money_musd:
+      value: 3000
+      source: 'judgment: contingency room inside the 2026 defense budget, about 1.5 two-week periods of income; more needs
+        a supplementary budget law or US emergency aid such as the April 2024 US supplemental appropriation'
+    income_musd:
+      value: 2033
+      source: 'Times of Israel, March 2026: 2026 defense budget NIS 143bn ($45.8bn) plus NIS 22bn income-dependent spending,
+        which includes US military aid, https://www.timesofisrael.com/liveblog_entry/lawmakers-approve-2026-defense-budget-of-nis-143-billion/;
+        NIS 165bn = $52.85bn at the report''s rate, / 26 = 2,033'
+    upkeep_musd:
+      value: 1460
+      source: 'judgment: income minus room for reservist call-ups and discrete operations, which the rules charge separately;
+        that room (about $575m per two weeks) = the NIS 32bn war supplement added in March 2026 ($10.25bn / 26 = $394m; Finance
+        Ministry via Jerusalem Post and Times of Israel) plus about $180m for 60,000 reservists on duty'
+    munitions:
+      interceptors:
+        value: 1500
+        source: 'judgment: stocks are classified; all types combined (Iron Dome, David''s Sling, Arrow); RUSI estimated 81%
+          of the pre-war Arrow stock was fired by mid-March 2026 while the IDF denied a shortage (AFP/France 24, 28 Mar 2026,
+          https://www.france24.com/en/live-news/20260328-questions-over-israel-s-interceptor-stockpiles-as-mideast-war-drags-on);
+          partial restocking since the April 2026 ceasefire'
+      precision_munitions:
+        value: 10000
+        source: 'judgment: stocks are classified; US deliveries since 2023 total tens of thousands of bombs and guidance kits,
+          the air force dropped over 1,200 bombs in Iran in the first 24 hours of the war (Israeli figures via Wikipedia,
+          https://en.wikipedia.org/wiki/2026_Iran_war) and RUSI called precision munitions ''nearing exhaustion'' in March
+          2026 (AFP/France 24)'
+      artillery_shells:
+        value: 100000
+        source: 'judgment: stocks are classified; Israel relies on domestic production and US stocks, from which the US moved
+          about 300,000 shells held in Israel to Ukraine in 2023 (New York Times, January 2023)'
+    production:
+      interceptors:
+        value: 50
+        source: 'judgment: per two weeks, all types; press reports say the Defense Ministry signed a multi-billion-shekel
+          deal with Israel Aerospace Industries in December 2025 to expand Arrow 3 production and agreed in January 2026 to
+          triple output, with full rates years away; US deliveries add to this'
+      precision_munitions:
+        value: 500
+        source: 'judgment: per two weeks; deliveries from US sales approved in 2025 (including 35,529 general-purpose bombs
+          and 4,000 warheads, US State Department, February 2025) plus Israeli production'
+      artillery_shells:
+        value: 4000
+        source: 'judgment: per two weeks; Israeli production by Elbit Systems plus US deliveries'
+    domestic_support:
+      value: 40
+      source: 'judgment from polls: 37% confidence in the government (JPPI Israeli Society Index, July 2026, jppi.org.il);
+        Netanyahu''s camp won 42.1% of the vote on 27 Oct 2026 (Central Elections Committee results via https://en.wikipedia.org/wiki/2026_Israeli_legislative_election)'
+    standing:
+      value: 30
+      source: 'judgment: firm US backing, but ICC warrant for Netanyahu, ICJ genocide case, recognition of Palestine by 157
+        UN members incl. UK, France and Canada (Sept 2025), and Gulf anger at West Bank measures'
+    cohesion:
+      value: 45
+      source: 'judgment: transitional government that lost its majority on 27 Oct 2026; partners compete for position during
+        coalition talks; open friction with the IDF over manpower and the Haredi draft'
+  hamas:
+    forces_active:
+      value: 20000
+      source: 'judgment within published ranges: 20,000-40,000 (CIA World Factbook, via https://en.wikipedia.org/wiki/Gaza_war)
+        and 25,000-30,000+ (Wall Street Journal, June 2025, via https://en.wikipedia.org/wiki/Al-Qassam_Brigades); set near
+        the low end after continued losses in 2026'
+    forces_mobilized:
+      value: 0
+      source: 'judgment: no separate reserve system; all armed members are counted in forces_active'
+    money_musd:
+      value: 150
+      source: 'judgment: liquid funds only; the investment portfolio abroad (over $500m, US Treasury, May 2022) is largely
+        under sanctions and cash inside Gaza has been drained by three years of war'
+    income_musd:
+      value: 6
+      source: 'judgment: about $150m a year (/ 26) from levies on goods entering the Hamas-held zone, charities and diaspora
+        donations, and reduced Iranian support (Iran''s pre-war support to Palestinian armed groups was about $100m a year,
+        US State Department, Country Reports on Terrorism)'
+    upkeep_musd:
+      value: 7
+      source: 'judgment: about $180m a year (/ 26) for stipends to about 20,000 fighters, internal security staff and families
+        of the dead; slightly above income, as Hamas pays partial salaries'
+    munitions:
+      rockets:
+        value: 400
+        source: 'judgment: no reliable public count since 2024; rocket fire from Gaza has been rare since the October 2025
+          ceasefire, suggesting a few hundred short-range rockets at most'
+    production:
+      rockets:
+        value: 10
+        source: 'judgment: per two weeks; improvised workshops using unexploded ordnance and smuggled parts, constrained by
+          Israeli control of the Rafah border zone and the coast'
+    domestic_support:
+      value: 19
+      source: 'PCPSR poll, 7-11 Oct 2026: Hamas 19% overall (27% Gaza, 13% West Bank), down from 24% in August and 35% a year
+        earlier, https://www.pcpsr.org/en/node/1018'
+    standing:
+      value: 10
+      source: 'judgment: designated a terrorist organization by the US, EU and UK; hosted by Qatar and Turkey and engaged
+        by Egyptian, Qatari and Turkish mediators; Iran, its main state backer, weakened by the 2026 war'
+    cohesion:
+      value: 50
+      source: 'judgment: leader elected 35-34 in July 2026 over Meshaal''s rival camp; contested Gaza leadership vote; military
+        commander post vacant since May 2026; strong organizational discipline'
+  pa:
+    forces_active:
+      value: 30000
+      source: 'judgment: active security personnel in the West Bank; ECFR counts over 83,000 security personnel on the payroll
+        in the West Bank and Gaza combined, including staff idle in Gaza since 2007, https://ecfr.eu/special/mapping_palestinian_politics/introduction_security_forces/'
+    forces_mobilized:
+      value: 0
+      source: 'judgment: no reserve or mobilization system'
+    money_musd:
+      value: 300
+      source: 'judgment: remaining room to defer salaries and borrow from local banks, about six two-week periods of the current
+        cash gap; banks'' exposure to the PA already $4.2bn, 45% of all credit (World Bank, June 2026, https://www.worldbank.org/ext/en/country/westbankandgaza)'
+    income_musd:
+      value: 88
+      source: 'MAS Economic Update, April 2026, Table 1 (Ministry of Finance data): 2026 emergency budget domestic revenue
+        ILS 5.158bn + grants ILS 2.554bn = ILS 7.712bn = $2.28bn at MAS''s implied rate (ILS 11.86bn = $3.5bn), / 26 = 88;
+        clearance revenue excluded because Israel deducts or withholds all of it, https://mas.ps/cached_uploads/download/2026/05/03/economic-update-april-2026-eng-1777808015.pdf'
+    upkeep_musd:
+      value: 139
+      source: 'derived: income plus the cash deficit the PA finances through arrears and bank borrowing, over $550m in Jan-May
+        2026 after withheld revenues (World Bank, https://www.worldbank.org/ext/en/country/westbankandgaza), about $51m per
+        two weeks; consistent with salaries paid at about 60% (Al-Quds, 14 Feb 2026, https://alquds.com/en/posts/227845)'
+    munitions: {}
+    production: {}
+    domestic_support:
+      value: 20
+      source: 'PCPSR poll 97, 5-8 Aug 2026: 20% satisfied with President Abbas, 79% want him to resign, https://www.pcpsr.org/en/node/1014'
+    standing:
+      value: 50
+      source: 'judgment: State of Palestine recognized by 157 of 193 UN members (Sept 2025, https://en.wikipedia.org/wiki/International_recognition_of_Palestine)
+        and backed by the EU and Arab states, but sidelined by the US-led Board of Peace and criticized by donors over reform
+        and the postponed elections'
+    cohesion:
+      value: 45
+      source: 'judgment: Abbas tightened control of Fatah at its May 2026 conference, but rivalry between al-Sheikh, Faraj
+        and the Barghouti camp, salaries paid at about 60%, and armed networks in Jenin and Tulkarm outside Ramallah''s control'
+  iran:
+    forces_active:
+      value: 600000
+      source: 'IISS, The Military Balance 2026, via Wikipedia ''Islamic Republic of Iran Armed Forces'' (accessed 2026-12-05):
+        regular forces about 420,000 plus an IRGC of about 190,000 (DIA 2019), less about 7,000 military dead in 2026 (Hengaw,
+        8 Apr 2026, via Wikipedia ''Casualties of the 2026 Iran war''); https://en.wikipedia.org/wiki/Islamic_Republic_of_Iran_Armed_Forces'
+    forces_mobilized:
+      value: 0
+      source: 'judgment: IISS lists 350,000 trained reservists, but no general call-up has been reported since the April 2026
+        ceasefire'
+    money_musd:
+      value: 1500
+      source: 'judgment: discretionary war chest; the defence budget is about $6-7bn a year (IISS), foreign assets are frozen
+        and Iranian ports are under a US naval blockade (Wikipedia ''2026 Strait of Hormuz crisis''; Al Jazeera, 21 Nov 2026)'
+    income_musd:
+      value: 285
+      source: IISS estimate of about $7.4bn defence spending in 2025, via Wikipedia 'List of countries by military expenditures'
+        (accessed 2026-12-05), divided by 26; https://en.wikipedia.org/wiki/List_of_countries_by_military_expenditures
+    upkeep_musd:
+      value: 270
+      source: 'judgment: nearly all of the defence budget goes to pay and running costs, leaving a small margin under blockade'
+    munitions:
+      missiles:
+        value: 1800
+        source: 'Wall Street Journal via Ynet, Nov 2026: US intelligence estimates 1,500-2,500 ballistic missiles (low confidence),
+          Israeli officials over 1,500; a Western assessment via Bloomberg at least 1,700; https://www.ynetnews.com/article/hyz7en8czg'
+      drones:
+        value: 2000
+        source: 'judgment: US officials say Iran keeps ''large numbers'' of drones and short-range missiles (WSJ via Ynet,
+          Nov 2026) but give no count; https://www.ynetnews.com/article/hyz7en8czg'
+    production:
+      missiles:
+        value: 23
+        source: 'The Jewish Chronicle, Nov 2026: about 50 ballistic missiles a month, about half the pre-war rate; https://www.thejc.com/news/world/iran-building-50-missiles-a-month-in-push-to-replenish-arsenal-bbv6xvzb'
+      drones:
+        value: 100
+        source: 'judgment: no public figure; assumed above missile output but limited by strikes on industry and the blockade'
+    domestic_support:
+      value: 35
+      source: 'judgment: wartime hardship under blockade after the leadership was decapitated in February 2026; no reliable
+        polling'
+    standing:
+      value: 12
+      source: 'judgment: attacks on Gulf states and on shipping in the Strait of Hormuz; G7 call in September 2026 for Iran
+        to end support for Houthi attacks on Saudi Arabia (Wikipedia ''Houthis''); https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis'
+    cohesion:
+      value: 55
+      source: 'judgment: succession to Mojtaba Khamenei, reported wounded, after Ali Khamenei was killed on 28 Feb 2026 (Wikipedia
+        ''2026 Iran war''); https://en.wikipedia.org/wiki/2026_Iran_war'
+  hezbollah:
+    forces_active:
+      value: 40000
+      source: 'Janes (2017) via Wikipedia ''Hezbollah armed strength'': over 20,000 full-time fighters and about 20,000 reservists;
+        2026 war losses (Israel claims about 2,500 killed, Hezbollah about 1,000; Wikipedia ''2026 Lebanon war'') assumed
+        offset by recruitment (judgment); https://en.wikipedia.org/wiki/Hezbollah_armed_strength'
+    forces_mobilized:
+      value: 0
+      source: 'judgment: reservists are counted in forces_active; no separate call-up figure'
+    money_musd:
+      value: 300
+      source: 'judgment: about $1bn of Iranian funds moved to Hezbollah in 2025 (Wikipedia ''Hezbollah''); Israeli strikes
+        hit its cash stores and Al-Qard Al-Hassan branches in March 2026; https://en.wikipedia.org/wiki/Hezbollah'
+    income_musd:
+      value: 35
+      source: 'Wikipedia ''Hezbollah'' (accessed 2026-12-05): about $1bn of Iranian funds in 2025, about $38m per two weeks;
+        reduced by the 2026 war and the blockade of Iran (judgment); https://en.wikipedia.org/wiki/Hezbollah'
+    upkeep_musd:
+      value: 33
+      source: 'judgment: fighters'' pay, social services and housing aid of $14,000 per destroyed home announced in October
+        2026 (TIMEP, 4 Dec 2026); https://timep.org/2026/12/04/south-lebanon-between-stalled-diplomacy-insecurity-and-political-deadlock/'
+    munitions:
+      rockets:
+        value: 20000
+        source: 'judgment: pre-2023 estimates of 40,000-120,000 rockets (Wikipedia ''Hezbollah armed strength''); large shares
+          destroyed or fired in the 2024 and 2026 wars; rebuilding reported (TIMEP, 4 Dec 2026)'
+      missiles:
+        value: 300
+        source: 'judgment: a limited stock of guided M-600-type missiles (Wikipedia ''Hezbollah armed strength''), heavily
+          targeted in 2024 and 2026'
+      drones:
+        value: 800
+        source: 'judgment: drones used throughout the 2026 war (Wikipedia ''Hezbollah armed strength''); no public count'
+    production:
+      rockets:
+        value: 100
+        source: 'judgment: local manufacture and smuggling, constrained by the loss of the route through Syria and Lebanon''s
+          March 2026 ban on Hezbollah''s military activity'
+      drones:
+        value: 20
+        source: 'judgment: local assembly of simple drones'
+    domestic_support:
+      value: 45
+      source: 'judgment: strong among its Shia base, broad Lebanese opposition to renewed war; about 300,000 people still
+        displaced (OCHA, 31 Oct 2026, via TIMEP, 4 Dec 2026)'
+    standing:
+      value: 10
+      source: 'judgment: Lebanese government ban on its military activity (March 2026); designated a terrorist organization
+        by the US, its military wing listed by the EU'
+    cohesion:
+      value: 60
+      source: 'judgment: Naim Qassem has led since Israel killed Hassan Nasrallah and his designated successor in 2024; the
+        group stays disciplined but strained by two wars'
+  houthis:
+    forces_active:
+      value: 200000
+      source: 'judgment: Wikipedia ''Houthis'' lists 350,000 members (2024, citing AAFC); outside estimates are lower; https://en.wikipedia.org/wiki/Houthis'
+    forces_mobilized:
+      value: 0
+      source: 'judgment: counted in forces_active'
+    money_musd:
+      value: 400
+      source: 'judgment: no reliable public figure for revenues from customs, taxes and fuel imports in Houthi-held Yemen'
+    income_musd:
+      value: 60
+      source: 'judgment: no reliable public figure; set to cover running costs with a small margin'
+    upkeep_musd:
+      value: 55
+      source: 'judgment: the war with Saudi Arabia since July 2026 raises costs (Wikipedia ''Bab al-Mandab Strait crisis'')'
+    munitions:
+      missiles:
+        value: 400
+        source: 'judgment: near-daily missile and drone attacks on Saudi Arabia since August 2026 (Arab News, 5 Dec 2026)
+          and fire at Israel resumed in March 2026; no public stock estimate; https://www.arabnews.com/saudi-arabia/coalition-houthis-attack-farasan-port-with-ballistic-missile-3015302'
+      drones:
+        value: 1500
+        source: 'judgment: drones are the most used Houthi weapon against Saudi Arabia and shipping; no public stock estimate'
+    production:
+      missiles:
+        value: 10
+        source: 'judgment: local assembly with Iranian components'
+      drones:
+        value: 60
+        source: 'judgment: local assembly of drones'
+    domestic_support:
+      value: 30
+      source: 'Sana''a Center survey (2024) via Wikipedia ''Houthis'': 8% of people in Houthi-held areas viewed the movement
+        positively and 20% negatively; set low (judgment)'
+    standing:
+      value: 5
+      source: 'judgment: G7 condemnation of attacks on Saudi Arabia (September 2026, via Wikipedia ''Houthis'') and attacks
+        on shipping'
+    cohesion:
+      value: 75
+      source: 'judgment: centralized movement under Abdul-Malik al-Houthi'
+  pij:
+    forces_active:
+      value: 4000
+      source: 'US ODNI Counterterrorism Guide via Wikipedia ''Palestinian Islamic Jihad'' (as of July 2026): about 4,000;
+        https://en.wikipedia.org/wiki/Palestinian_Islamic_Jihad'
+    forces_mobilized:
+      value: 0
+      source: 'judgment: no separate call-up'
+    money_musd:
+      value: 10
+      source: 'judgment: small reserves; funding depends on Iran'
+    income_musd:
+      value: 1.5
+      source: 'Al-Monitor (2019) via Wikipedia ''Palestinian Islamic Jihad'': about $70m a year from the IRGC (about $2.7m
+        per two weeks); assumed lower in 2026 because of Iran''s own war (judgment)'
+    upkeep_musd:
+      value: 1.4
+      source: 'judgment: pay for about 4,000 members and families of the dead'
+    munitions:
+      rockets:
+        value: 300
+        source: 'judgment: no reliable public count; rocket fire from Gaza has been negligible since the October 2025 ceasefire'
+    production:
+      rockets:
+        value: 5
+        source: 'judgment: limited local manufacture under Israeli surveillance'
+    domestic_support:
+      value: 25
+      source: 'judgment: junior partner to Hamas with a narrower base'
+    standing:
+      value: 5
+      source: 'judgment: designated a terrorist organization by the US, the EU and others'
+    cohesion:
+      value: 60
+      source: 'judgment: hierarchical, but its Gaza and West Bank units were hit hard in 2023-25'
+  gaza_militias:
+    forces_active:
+      value: 1200
+      source: 'FDD''s Long War Journal (19 Oct 2025) via Wikipedia ''Popular Forces'': 500-700 fighters in the Popular Forces;
+        several smaller groups added (judgment); https://en.wikipedia.org/wiki/Popular_Forces'
+    forces_mobilized:
+      value: 0
+      source: 'judgment: no separate call-up'
+    money_musd:
+      value: 5
+      source: 'judgment: Israel acknowledged arming such groups in 2025 but no amounts are published'
+    income_musd:
+      value: 0.8
+      source: 'judgment: Israeli support and control of some aid routes (Wikipedia ''Anti-Hamas insurgency in the Gaza Strip'')'
+    upkeep_musd:
+      value: 0.7
+      source: 'judgment: pay for about 1,200 fighters'
+    munitions: {}
+    production: {}
+    domestic_support:
+      value: 5
+      source: 'judgment: widely seen in Gaza as collaborators and accused of looting aid (Wikipedia ''Anti-Hamas insurgency
+        in the Gaza Strip''); https://en.wikipedia.org/wiki/Anti-Hamas_insurgency_in_the_Gaza_Strip'
+    standing:
+      value: 5
+      source: 'judgment: no international recognition; reports link the Popular Forces to aid looting'
+    cohesion:
+      value: 35
+      source: 'judgment: several separate groups; the Popular Forces'' founder Yasser Abu Shabab was killed in December 2025
+        (Wikipedia ''Popular Forces'')'
+  isf:
+    forces_active:
+      value: 0
+      source: 'AP via KSAT, 4 Dec 2026: the force has not entered Gaza; up to 500 troops expected within 30-60 days; https://www.ksat.com/news/world/2026/12/04/international-force-could-enter-gaza-in-a-month-board-of-peace-head-tells-the-ap/'
+    forces_mobilized:
+      value: 0
+      source: 'judgment: pledged contingents are not yet deployed or costed'
+    money_musd:
+      value: 100
+      source: 'judgment: Board of Peace pledges reached about $17bn by May 2026 (Wikipedia ''Board of Peace''), but no ISF
+        budget is published; https://en.wikipedia.org/wiki/Board_of_Peace'
+    income_musd:
+      value: 10
+      source: 'judgment: donor funding through the Board of Peace'
+    upkeep_musd:
+      value: 2
+      source: 'judgment: headquarters and logistics only until troops deploy'
+    munitions: {}
+    production: {}
+    domestic_support:
+      value: 45
+      source: 'judgment: publics in contributing states are divided; Indonesia paused its engagement in March 2026 (Wikipedia
+        ''Board of Peace'')'
+    standing:
+      value: 60
+      source: 'judgment: mandated by UN Security Council Resolution 2803 (Wikipedia ''International Stabilization Force'');
+        https://en.wikipedia.org/wiki/International_Stabilization_Force'
+    cohesion:
+      value: 50
+      source: 'judgment: multinational and untested'
+shared:
+  gaza_humanitarian:
+    value: 20
+    source: 'judgment: 0 = famine and collapse, 100 = normal life; at least 81% of structures damaged, 1.6 million in crisis-level
+      food insecurity or worse (Oct 2025-Apr 2026), reconstruction not begun and entry of goods tightly controlled (MAS, April
+      2026; Al Jazeera, 30 Nov 2026); better than the famine of August 2025'
+  gaza_control_israel:
+    value: 58
+    source: 'judgment from estimates: 57.8% under direct Israeli control (Gisha, https://gisha.org/en/the-yellow-line/); about
+      60% (Al Jazeera, 30 Nov 2026, https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force);
+      about 65% incl. access-restricted areas (OCHA); 3 points of the IDF-held area assigned to ''other'''
+  gaza_control_hamas:
+    value: 39
+    source: 'judgment: the area west of the Yellow Line where Hamas holds de facto security control (with allied factions
+      such as Islamic Jihad), after it formally handed civil administration to the technocratic committee on 6 July 2026'
+  gaza_control_other:
+    value: 3
+    source: 'judgment: pockets run by Israeli-backed armed groups (Popular Forces, Counter-Terrorism Strike Force and others)
+      inside the IDF-held area; the stabilization force and the technocratic committee are not yet deployed in Gaza'
+  hostages_held:
+    value: 0
+    source: 'Times of Israel, 26 Jan 2026: remains of Ran Gvili, the last hostage in Gaza, returned to Israel, https://www.timesofisrael.com/all-of-them-home-now-body-of-last-hostage-ran-gvili-found-in-gaza-returned-to-israel/'
+  prisoners_held:
+    value: 9400
+    source: 'Al Jazeera, 25 Nov 2026, citing Palestinian prisoners'' institutions: more than 9,400 Palestinians in Israeli
+      custody in October 2026, incl. 1,419 Gaza detainees held as ''unlawful combatants''; B''Tselem counted 9,187 at end-June
+      2026, https://www.aljazeera.com/news/2026/11/25/sentences-served-but-gaza-prisoners-remain-behind-israeli-bars'
+  west_bank_settlement_index:
+    value: 70
+    source: 'judgment: 0 = no settlement activity, 100 = maximal; record pace: final approval of E1 (Aug 2025), 22 new settlements
+      approved in May 2025, the Feb 2026 cabinet decision to register West Bank land as state property, and over 200 settler
+      attacks in March 2026 alone (OCHA via MAS, April 2026)'
+  west_bank_annexation_steps:
+    value: 4
+    source: 'judgment: count of binding measures since 2023 that extend Israeli civil authority: partial repeal of the Disengagement
+      Law in the northern West Bank (Mar 2023); transfer of Civil Administration powers to a civilian settlement administration
+      under Smotrich (2023-24); cabinet land-registration decision (15 Feb 2026); transfer of civilian enforcement from the
+      army to the Israel Police (Aug 2026); non-binding Knesset votes of July and October 2025 excluded, https://en.wikipedia.org/wiki/Proposed_Israeli_annexation_of_the_West_Bank'
+trust:
+  hamas|israel:
+    value: 3
+    source: 'judgment: no direct channel; Israel killed Hamas''s military chiefs during the ceasefire and holds 58-65% of
+      Gaza; Hamas refuses disarmament; each accuses the other of violating the October 2025 ceasefire'
+  israel|pa:
+    value: 15
+    source: 'judgment: security coordination continues, but Israel has withheld clearance revenue since May 2025, opposes
+      a PA role in Gaza and advanced land registration; the PA calls these annexation and Israel''s foreign minister says
+      Abbas is fooling the world'
+  hamas|pa:
+    value: 15
+    source: 'judgment: rivals since the 2007 split; the PA demands Hamas''s weapons; Hamas formed an electoral alliance with
+      Abbas''s foe Mohammed Dahlan and Islamic Jihad in September 2026; occasional Cairo talks'

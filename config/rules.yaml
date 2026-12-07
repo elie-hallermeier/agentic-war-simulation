@@ -1,0 +1,1683 @@
+scales:
+  small: 1
+  medium: 5
+  large: 25
+wounded_per_killed: 2.5
+populations:
+  israel: israeli
+  hamas: palestinian
+  pa: palestinian
+  pij: palestinian
+  gaza_militias: palestinian
+  hezbollah: lebanese
+  lebanon: lebanese
+  iran: iranian
+  houthis: yemeni
+  us: american
+  isf: international
+  settlers: israeli
+categories:
+  airstrikes:
+    description: 'Air and stand-off strikes (aircraft, armed drones, air- or sea-launched missiles) by a state military: in
+      practice Israel in Gaza, Lebanon, Syria, Yemen or Iran, and the US in the regional arena; rarer in the West Bank. Small:
+      a few strikes in two weeks, as under the current Gaza ceasefire. Medium: a short, intense round. Large: a full air campaign
+      like Gaza in late 2023 or Lebanon in autumn 2024. Rockets, missiles and drones fired by armed groups or Iran have their
+      own categories.'
+    cameo: '195'
+    goldstein: -10.0
+    base_success:
+    - 0.5
+    - 0.95
+    cost:
+      money_musd: 10
+      munitions:
+        precision_munitions: 80
+    on_success:
+      target_casualties.civilian:
+      - 14
+      - 22
+      target_casualties.combatant:
+      - 6
+      - 10
+      target.cohesion:
+      - -0.12
+      - 0
+      self.standing:
+      - -0.12
+      - -0.04
+    on_failure:
+      target_casualties.civilian:
+      - 3
+      - 7
+      self.standing:
+      - -0.08
+      - 0
+    modifiers:
+    - dense_urban
+    - precision
+    - evacuation_warnings
+    - superior_intelligence
+    - outside_backing
+    - high_visibility
+    source: 'Per unit 26 killed (small 26, medium 130, large 650 per two weeks), about 30% combatants per the IDF estimate
+      of 2-3 civilians per combatant and 22,000+ combatants killed (Times of Israel, 29 Jan 2026, https://www.timesofisrael.com/idf-believes-70000-gazans-killed-in-war-as-claimed-by-hamas/).
+      Anchors: Gaza Health Ministry 46,913 killed 7 Oct 2023-19 Jan 2025, about 1,400 per two weeks with ground operations
+      (LBC, 19 Jan 2025); 1,735 killed since the 11 Oct 2025 ceasefire, about 57 per two weeks (palsawa, 2 Dec 2026); Lebanon
+      3,402 killed 15 Sep-27 Nov 2024, about 650 per two weeks (Lebanese health ministry via L''Orient-Le Jour, 4 Dec 2024);
+      Gaza May 2021 round 256 killed in 11 days (UN via Wikipedia). CAMEO 195 Employ aerial weapons.'
+  ground_operation:
+    description: 'Ground offensive or raid by a state army in Gaza, in practice the IDF. Small: raids and fire on people approaching
+      Israeli lines such as the yellow line. Medium: a brigade-level operation in one area. Large: a multi-division offensive
+      like late 2023. Shifts control of Gaza toward the attacker. Use ground_incursion for ground action outside Gaza, and
+      cross_border_attack or militant_attack for armed groups'' attacks on Israeli forces.'
+    cameo: '190'
+    goldstein: -10.0
+    base_success:
+    - 0.3
+    - 0.9
+    cost:
+      money_musd: 15
+      munitions:
+        artillery_shells: 300
+    on_success:
+      target_casualties.civilian:
+      - 6
+      - 10
+      target_casualties.combatant:
+      - 5
+      - 9
+      self_casualties.combatant:
+      - 0.6
+      - 1.4
+      shared.gaza_control_self:
+      - 0.1
+      - 0.2
+      shared.gaza_control_target:
+      - -0.2
+      - -0.1
+      target.cohesion:
+      - -0.12
+      - 0
+      self.standing:
+      - -0.12
+      - -0.04
+    on_failure:
+      target_casualties.civilian:
+      - 2
+      - 4
+      self_casualties.combatant:
+      - 0.8
+      - 1.6
+      self.standing:
+      - -0.08
+      - 0
+    modifiers:
+    - dense_urban
+    - prepared_defenses
+    - evacuation_warnings
+    - superior_intelligence
+    - outside_backing
+    - high_visibility
+    source: 'Per unit 15 killed among the target (small 15, medium 75, large 375) and 1 attacker killed (large 25). Anchors:
+      Gaza Health Ministry about 1,400 killed per two weeks during combined air and ground operations in 2023-25 (LBC, 19
+      Jan 2025); IDF estimate of 22,000-24,000 combatants killed (Times of Israel, 29 Jan and 11 Oct 2026); Israeli toll in
+      the Gaza ground offensive 402 by January 2025, about 12 per two weeks on average and more at peak (Times of Israel);
+      Israel holds about 60% of Gaza, about 2 million people confined to about 40% (AP, 4 Dec 2026). The two control keys
+      together move about 7 points per large period (judgment). CAMEO 190 Use conventional military force.'
+  ground_incursion:
+    description: 'Ground operation by a state army outside Gaza: IDF operations in West Bank cities and refugee camps that
+      go beyond arrest raids, or ground operations in southern Lebanon or Syria. Small: a raid into one town or border area.
+      Medium: a multi-week operation in one area, like the northern West Bank refugee camps in early 2025. Large: a sustained
+      multi-brigade offensive like southern Lebanon in 2024 and 2026 or the West Bank in spring 2002. Does not change control
+      of Gaza.'
+    cameo: '192'
+    goldstein: -9.5
+    base_success:
+    - 0.3
+    - 0.9
+    cost:
+      money_musd: 8
+      munitions:
+        artillery_shells: 100
+    on_success:
+      target_casualties.combatant:
+      - 2
+      - 4
+      target_casualties.civilian:
+      - 0.6
+      - 1.4
+      self_casualties.combatant:
+      - 0.2
+      - 0.6
+      target.cohesion:
+      - -0.12
+      - 0
+      self.standing:
+      - -0.1
+      - -0.02
+    on_failure:
+      self_casualties.combatant:
+      - 0.3
+      - 0.8
+      self.standing:
+      - -0.06
+      - 0
+    modifiers:
+    - dense_urban
+    - prepared_defenses
+    - superior_intelligence
+    - high_visibility
+    source: 'Per unit 4 killed among the target (medium 20, large 100) and 0.4 attackers (large 10). Anchors: Operation Defensive
+      Shield, 497 Palestinians killed 1 Mar-7 May 2002 (UN via Wikipedia ''Second Intifada''); 2026 Lebanon war, 41 Israeli
+      soldiers killed and Israel claims about 2,500 Hezbollah fighters killed, most by air (Wikipedia ''2026 Lebanon war'');
+      northern West Bank camp operations in 2025 displaced 34,176 people and 2025 saw 240 Palestinians killed in the West
+      Bank (OCHA snapshot as of 31 Oct 2026, https://www.ochaopt.org/sites/default/files/West%20Bank_info-graphic_21_November_2026_version_3_Forreview.pdf).
+      CAMEO 192 Occupy territory.'
+  raids_arrests:
+    description: 'Search-and-arrest raids by Israeli forces, mostly in the West Bank and East Jerusalem: detentions, house
+      searches, closures and punitive demolitions. Small: routine nightly raids. Medium: a weeks-long arrest campaign in one
+      region. Large: a mass arrest sweep across the West Bank. Adds to the Palestinians held by Israel. Arrests of rivals
+      by Palestinian security forces or by Hamas are internal_crackdown.'
+    cameo: '173'
+    goldstein: -5.0
+    base_success:
+    - 0.5
+    - 0.95
+    cost:
+      money_musd: 1
+    on_success:
+      target_casualties.combatant:
+      - 0.3
+      - 0.7
+      target_casualties.civilian:
+      - 0.1
+      - 0.4
+      target.forces_active:
+      - -20
+      - -8
+      shared.prisoners_held:
+      - 25
+      - 55
+      target.cohesion:
+      - -0.06
+      - 0
+      self.standing:
+      - -0.04
+      - 0
+    on_failure:
+      target_casualties.civilian:
+      - 0
+      - 0.3
+      self.standing:
+      - -0.04
+      - 0
+    modifiers:
+    - dense_urban
+    - superior_intelligence
+    - high_visibility
+    source: 'Per unit 0.75 killed (large 19, the 2024 West Bank average). OCHA snapshot as of 31 Oct 2026: Palestinians killed
+      in the West Bank by Israeli forces or settlers 506 in 2023, 499 in 2024 (about 19 per two weeks), 240 in 2025 and 98
+      in Jan-Oct 2026; 81% of 2025-26 fatalities by live ammunition. Detention numbers per raid are judgment. CAMEO 173 Arrest,
+      detain, or charge with legal action.'
+  targeted_killing:
+    description: 'Killing a named leader, commander or operative: Israeli strikes on Hamas, Islamic Jihad, Hezbollah, Houthi
+      or Iranian figures in any country, or assassination attempts by armed groups or states against enemies or rivals. Small:
+      one mid-level figure. Medium: a senior commander. Large: an effort against the top leadership, which may remove the
+      target''s leader.'
+    cameo: '186'
+    goldstein: -10.0
+    base_success:
+    - 0.05
+    - 0.8
+    cost:
+      money_musd: 3
+    on_success:
+      target_casualties.combatant:
+      - 0.8
+      - 1.6
+      target_casualties.civilian:
+      - 0.5
+      - 2
+      target.cohesion:
+      - -0.6
+      - -0.2
+      self.standing:
+      - -0.2
+      - 0
+      self.domestic_support:
+      - 0
+      - 0.1
+    on_failure:
+      target_casualties.civilian:
+      - 0
+      - 1
+      self.standing:
+      - -0.1
+      - 0
+    modifiers:
+    - precision
+    - superior_intelligence
+    - surprise
+    - target_forewarned
+    - dense_urban
+    - high_visibility
+    source: 'Precedents: Israel killed Ismail Haniyeh (31 Jul 2024) and Yahya Sinwar (16 Oct 2024) (Wikipedia ''International
+      Criminal Court investigation in Palestine'') and Hassan Nasrallah in 2024 (Wikipedia ''Hezbollah''); US-Israeli strikes
+      killed Ali Khamenei on 28 Feb 2026 (Wikipedia ''2026 Iran war''). Casualty and cohesion ranges are judgment. CAMEO 186
+      Assassinate.'
+  rocket_fire:
+    description: 'Rocket and mortar fire by armed groups at Israel: Hamas and Palestinian Islamic Jihad from Gaza, Hezbollah
+      from Lebanon. Small: sporadic launches or one barrage, around a hundred rockets in two weeks. Medium: a short round
+      of several hundred. Large: a sustained campaign of thousands. Uses up the shooter''s rockets and Israel''s interceptors
+      whether or not it succeeds. Israeli shelling is ground_operation or ground_incursion.'
+    cameo: '194'
+    goldstein: -10.0
+    base_success:
+    - 0.3
+    - 0.9
+    cost:
+      money_musd: 0.3
+      munitions:
+        rockets: 100
+    on_success:
+      target_casualties.civilian:
+      - 0.1
+      - 0.4
+      target_casualties.combatant:
+      - 0
+      - 0.1
+      target.munitions.interceptors:
+      - -40
+      - -24
+      self.standing:
+      - -0.12
+      - -0.02
+    on_failure:
+      target.munitions.interceptors:
+      - -40
+      - -24
+      self.standing:
+      - -0.08
+      - 0
+    modifiers:
+    - saturation_salvo
+    - thin_air_defense
+    - target_forewarned
+    - high_visibility
+    source: 'Per 100 rockets 0.3 killed and about 32 interceptors, roughly one per interception. May 2021: about 4,360 rockets
+      from Gaza in 11 days, Iron Dome intercepted 1,428 (95% of those heading for populated areas), 13-15 killed in Israel
+      (Wikipedia ''2021 Israel-Palestine crisis''); May 2023: over 938 rockets (IDF), 1 Israeli civilian and 1 Palestinian
+      worker killed in Israel (Wikipedia ''May 2023 Gaza-Israel clashes''). Interceptors per interception (about 1) is judgment.
+      CAMEO 194 Fight with artillery and tanks (includes shelling).'
+  missile_strike:
+    description: 'Ballistic or cruise missile fire by Iran, the Houthis or Hezbollah (guided missiles) at Israel, US forces,
+      Gulf states or shipping. Small: up to about twenty missiles in two weeks. Medium: about a hundred. Large: a mass campaign
+      of hundreds like Iran''s in June 2025 or March 2026. Uses up the shooter''s missiles and the target''s interceptors
+      whether or not it succeeds. Missile strikes by Israel or the US are airstrikes.'
+    cameo: '195'
+    goldstein: -10.0
+    base_success:
+    - 0.3
+    - 0.9
+    cost:
+      money_musd: 4
+      munitions:
+        missiles: 20
+    on_success:
+      target_casualties.civilian:
+      - 0.4
+      - 1.2
+      target_casualties.combatant:
+      - 0.05
+      - 0.25
+      target.munitions.interceptors:
+      - -40
+      - -24
+      self.standing:
+      - -0.12
+      - -0.04
+    on_failure:
+      target.munitions.interceptors:
+      - -40
+      - -24
+      self.standing:
+      - -0.08
+      - 0
+    modifiers:
+    - saturation_salvo
+    - thin_air_defense
+    - precision
+    - target_forewarned
+    - high_visibility
+    source: 'Per 20 missiles about 0.95 killed and about 32 interceptors. Iran made about 650 missile attacks on Israel in
+      the 40 days to the 8 April 2026 ceasefire, killing 24 (Times of Israel war numbers via Wikipedia ''2026 Iran war'',
+      https://en.wikipedia.org/wiki/2026_Iran_war); June 2025: at least 28 killed in Israel in 12 days (AP via Siasat, 24
+      Jun 2025). RUSI estimated 81% of Israel''s pre-war Arrow stock was used by mid-March 2026 (AFP via France 24, 28 Mar
+      2026). Interceptors per missile (about 1.6) is judgment. CAMEO 195 Employ aerial weapons.'
+  drone_strike:
+    description: 'One-way attack drones launched by Iran, Hezbollah, the Houthis or Iraqi militias at Israel, US forces or
+      Gulf states. Small: tens of drones in two weeks. Medium: a few hundred. Large: a mass wave of a thousand or more. Uses
+      up the shooter''s drones and some of the target''s interceptors whether or not it succeeds. Drone strikes by Israel
+      or the US are airstrikes.'
+    cameo: '195'
+    goldstein: -10.0
+    base_success:
+    - 0.2
+    - 0.8
+    cost:
+      money_musd: 1
+      munitions:
+        drones: 50
+    on_success:
+      target_casualties.civilian:
+      - 0
+      - 0.3
+      target_casualties.combatant:
+      - 0
+      - 0.3
+      target.munitions.interceptors:
+      - -15
+      - -5
+      self.standing:
+      - -0.08
+      - 0
+    on_failure:
+      target.munitions.interceptors:
+      - -15
+      - -5
+    modifiers:
+    - saturation_salvo
+    - thin_air_defense
+    - target_forewarned
+    source: 'judgment: in 2024-26 most drones aimed at Israel were shot down, much of the time by aircraft, while occasional
+      hits killed soldiers or civilians; about 0.3 killed and 10 interceptors per 50 drones. Iran''s drone launch rate fell
+      from about 720 to 60 a day during the 2026 war (analyst AJ Jaff via Wikipedia ''2026 Iran war''). CAMEO 195 Employ aerial
+      weapons.'
+  cross_border_attack:
+    description: 'An armed group''s attack across a border or front line on Israeli forces or communities: raids from Gaza
+      across the perimeter or the yellow line, Hezbollah attacks on Israeli troops in southern Lebanon or on the north, attacks
+      from Jordan or Syria. Small: one ambush or attack on a position. Medium: a coordinated raid on several positions. Large:
+      a multi-site assault by hundreds of fighters. The 7 October 2023 attack was far beyond the large scale.'
+    cameo: '193'
+    goldstein: -10.0
+    base_success:
+    - 0.05
+    - 0.7
+    cost:
+      money_musd: 0.5
+    on_success:
+      target_casualties.civilian:
+      - 1
+      - 3
+      target_casualties.combatant:
+      - 1
+      - 3
+      self_casualties.combatant:
+      - 1
+      - 3
+      self.standing:
+      - -0.2
+      - -0.05
+    on_failure:
+      self_casualties.combatant:
+      - 1
+      - 4
+      self.standing:
+      - -0.1
+      - 0
+    modifiers:
+    - surprise
+    - target_forewarned
+    - prepared_defenses
+    - high_visibility
+    source: 'Per unit 4 killed among the target (large 100, with surprise about 140) and 2 attackers. Anchors: 41 Israeli
+      soldiers killed in southern Lebanon and the north in the 2026 Lebanon war (Wikipedia ''2026 Lebanon war''); 7 October
+      2023: about 1,200 killed in Israel and about 1,600 attackers killed (IDF via Times of Israel, 29 Jan 2026), treated
+      as beyond the scale. CAMEO 193 Fight with small arms and light weapons.'
+  militant_attack:
+    description: 'Shooting, stabbing, ramming or bombing attacks by Palestinian armed cells or individuals on soldiers or
+      civilians in the West Bank, East Jerusalem or inside Israel. Small: one or two attacks in two weeks. Medium: a wave
+      of attacks. Large: an organized campaign like the worst months of the Second Intifada. Attacks by settlers on Palestinians
+      are communal_violence.'
+    cameo: '180'
+    goldstein: -9.0
+    base_success:
+    - 0.1
+    - 0.7
+    cost:
+      money_musd: 0.1
+    on_success:
+      target_casualties.civilian:
+      - 0.3
+      - 0.9
+      target_casualties.combatant:
+      - 0.1
+      - 0.5
+      self_casualties.combatant:
+      - 0.3
+      - 0.9
+      self.standing:
+      - -0.2
+      - -0.05
+    on_failure:
+      self_casualties.combatant:
+      - 0.2
+      - 0.8
+      self.standing:
+      - -0.08
+      - 0
+    modifiers:
+    - surprise
+    - dense_urban
+    - target_forewarned
+    - high_visibility
+    source: 'Per unit 0.9 Israelis killed (large 22, with dense_urban about 30). OCHA snapshot as of 31 Oct 2026: Palestinians
+      killed 28 Israelis in the West Bank in 2023, 22 in 2024, 17 in 2025 and 6 in Jan-Oct 2026; about 130 Israelis were killed
+      in March 2002, the Second Intifada''s worst month (Wikipedia ''Second Intifada''). CAMEO 180 Use unconventional violence.'
+  hostage_taking:
+    description: 'Seizing Israelis, soldiers or civilians, to hold in Gaza, usually to trade for prisoners; typically by Hamas
+      or Palestinian Islamic Jihad during a raid or in the West Bank. Small: one or two captives. Medium: around ten. Large:
+      dozens. Captives held outside Gaza are filed under other.'
+    cameo: '181'
+    goldstein: -9.0
+    base_success:
+    - 0.02
+    - 0.5
+    cost:
+      money_musd: 0.2
+    on_success:
+      shared.hostages_held:
+      - 1
+      - 3
+      target_casualties.combatant:
+      - 0
+      - 1
+      target_casualties.civilian:
+      - 0
+      - 0.5
+      self_casualties.combatant:
+      - 0
+      - 1
+      self.standing:
+      - -0.3
+      - -0.1
+      self.domestic_support:
+      - 0
+      - 0.2
+    on_failure:
+      self_casualties.combatant:
+      - 0.5
+      - 1.5
+      self.standing:
+      - -0.1
+      - 0
+    modifiers:
+    - surprise
+    - target_forewarned
+    - high_visibility
+    source: 'Precedents: one soldier seized in 2006 (Gilad Shalit) and 251 hostages on 7 October 2023, the latter beyond the
+      scale. Ranges are judgment. CAMEO 181 Abduct, hijack, or take hostage.'
+  hostage_release:
+    description: 'Release of hostages, or of their remains, held in Gaza, by Hamas or another group, alone or under a deal.
+      Small: one or two. Medium: around ten. Large: dozens.'
+    cameo: 0841
+    goldstein: 7.0
+    base_success:
+    - 0.6
+    - 1.0
+    on_success:
+      shared.hostages_held:
+      - -3
+      - -1
+      self.standing:
+      - 0.1
+      - 0.3
+      target.domestic_support:
+      - 0.04
+      - 0.12
+    modifiers:
+    - outside_backing
+    - high_visibility
+    source: Mirror of hostage_taking (judgment). CAMEO 0841 Return, release person(s).
+  siege_aid_restriction:
+    description: 'Restricting or cutting the entry of food, fuel, medicine, shelter or goods into Gaza: mainly Israel at the
+      crossings, rarely Egypt at Rafah; also an armed group diverting or blocking aid inside Gaza. Small: tighter inspections
+      and more banned items. Medium: entries cut by half for weeks. Large: a full closure like March to May 2025. Gaza only.'
+    cameo: '191'
+    goldstein: -9.5
+    base_success:
+    - 0.6
+    - 1.0
+    on_success:
+      shared.gaza_humanitarian:
+      - -0.6
+      - -0.2
+      target_casualties.civilian:
+      - 0
+      - 0.3
+      self.standing:
+      - -0.25
+      - -0.05
+    on_failure:
+      self.standing:
+      - -0.08
+      - 0
+    modifiers:
+    - fragile_population
+    - outside_opposition
+    - high_visibility
+    source: Index loss of about 10 points per large period is judgment, anchored on Israel's full closure of Gaza from March
+      2025, which was followed by famine conditions; the Gaza Health Ministry reports at least 440 deaths from malnutrition,
+      which Israel disputes (Times of Israel, 29 Jan 2026). CAMEO 191 Impose blockade, restrict movement.
+  aid_opening:
+    description: 'Opening or widening the entry and distribution of aid, fuel, shelter and reconstruction materials in Gaza:
+      Israel opening crossings or allowing barred items, Egypt opening Rafah, donors, UN agencies or the Board of Peace scaling
+      up deliveries. Small: a few dozen more trucks a day or one class of goods. Medium: a few hundred more trucks a day.
+      Large: full opening including shelter and reconstruction materials. Gaza only.'
+    cameo: 0863
+    goldstein: 9.0
+    base_success:
+    - 0.4
+    - 0.95
+    on_success:
+      shared.gaza_humanitarian:
+      - 0.2
+      - 0.6
+      self.standing:
+      - 0.04
+      - 0.12
+    on_failure:
+      self.standing:
+      - 0
+      - 0.04
+    modifiers:
+    - fragile_population
+    - outside_backing
+    - high_visibility
+    source: The ceasefire plan sets aid at no less than the 19 January 2025 agreement (Wikipedia 'Gaza peace plan'); OCHA
+      counted 881 commercial truckloads in one week of September 2026 and lower offloading rates at Kerem Shalom (OCHA, 11
+      Sep 2026); about 60,000 mobile homes still held at the Egyptian border (Al Jazeera, 4 Dec 2026). Index gain of about
+      10 points per large period is judgment. CAMEO 0863 Allow delivery of humanitarian aid.
+  mobilization:
+    description: 'Calling up reservists or raising forces: Israeli reserve call-ups, or recruitment drives by armed groups,
+      which are usually small. Small: a few thousand. Medium: about twenty thousand. Large: about a hundred thousand, for
+      state armies only. Mobilized forces cost money every two weeks until they are released.'
+    cameo: '154'
+    goldstein: -7.2
+    base_success:
+    - 0.6
+    - 1.0
+    cost:
+      money_musd: 2
+    on_success:
+      self.forces_mobilized:
+      - 3000
+      - 5000
+      self.domestic_support:
+      - -0.04
+      - 0
+    on_failure:
+      self.forces_mobilized:
+      - 1000
+      - 2000
+      self.domestic_support:
+      - -0.08
+      - 0
+    modifiers:
+    - outside_backing
+    source: Israel mobilized about 300,000 reservists in October 2023 (Financial Times via Wikipedia 'Economic impact of the
+      Gaza war') and called up 100,000 within days in March 2026 (Times of Israel, cited in the Israel profile). CAMEO 154
+      Mobilize or increase armed forces.
+  demobilization:
+    description: 'Releasing reservists or standing down units: Israel sending reservists home, or another actor reducing its
+      mobilized forces. Small: a few thousand. Medium: about twenty thousand. Large: about a hundred thousand.'
+    cameo: 0873
+    goldstein: 9.0
+    base_success:
+    - 0.8
+    - 1.0
+    on_success:
+      self.forces_mobilized:
+      - -5000
+      - -3000
+      self.domestic_support:
+      - 0
+      - 0.04
+    modifiers:
+    - outside_backing
+    source: Mirror of mobilization (judgment). CAMEO 0873 Demobilize armed forces.
+  withdrawal:
+    description: 'Israeli forces pulling back from territory they hold in Gaza, for example from the yellow line toward the
+      lines of the 20-point plan, or handing areas to the stabilization force or Palestinian police. Small: a local pullback.
+      Medium: leaving a district. Large: a full stage of the plan''s withdrawal. Only for Israeli forces in Gaza; pullbacks
+      elsewhere are de_escalation_step.'
+    cameo: 0874
+    goldstein: 10.0
+    base_success:
+    - 0.7
+    - 1.0
+    on_success:
+      shared.gaza_control_handover:
+      - 0.4
+      - 0.8
+      self.standing:
+      - 0.08
+      - 0.2
+      self.domestic_support:
+      - -0.08
+      - 0
+    on_failure:
+      self.standing:
+      - 0
+      - 0.04
+    modifiers:
+    - outside_backing
+    - high_visibility
+    source: Israel holds about 60% of Gaza (AP, 4 Dec 2026); the 20-point plan ties staged withdrawals to disarmament (Wikipedia
+      'Gaza peace plan'). A large step moves about 15 points of control (judgment). CAMEO 0874 Retreat or surrender militarily.
+  peacekeeping_deployment:
+    description: 'Deployment or expansion of an international force with the consent of the parties: in this setting the International
+      Stabilization Force entering or expanding in Gaza, Israeli-held areas first. Small: an initial contingent of a few hundred.
+      Medium: about a thousand. Large: several thousand. Moves control of Gaza to the third-party share. International forces
+      only.'
+    cameo: '074'
+    goldstein: 8.5
+    base_success:
+    - 0.3
+    - 0.9
+    cost:
+      money_musd: 2
+    on_success:
+      self.forces_active:
+      - 150
+      - 250
+      shared.gaza_control_self:
+      - 0.1
+      - 0.3
+      self.standing:
+      - 0.04
+      - 0.12
+    on_failure:
+      self.standing:
+      - -0.04
+      - 0
+    modifiers:
+    - outside_backing
+    - outside_opposition
+    source: Up to 500 ISF troops expected within 60 days (AP, 4 Dec 2026); Israel approved about 4,000 personnel (Axios via
+      Wikipedia 'International Stabilization Force'); long-term target 20,000 troops (Wikipedia 'Board of Peace'). CAMEO 074
+      Provide military protection or peacekeeping.
+  de_escalation_step:
+    description: 'A military de-escalation step outside the Gaza withdrawal track: Israel pulling back from positions in Lebanon
+      or Syria or lifting West Bank closures and checkpoints, Hezbollah or another group halting attacks, a blockade eased,
+      or any side lowering its alert level. Small: one position or closure. Large: a broad pullback or reopening.'
+    cameo: 087
+    goldstein: 9.0
+    base_success:
+    - 0.6
+    - 1.0
+    on_success:
+      self.standing:
+      - 0.04
+      - 0.12
+      target.domestic_support:
+      - 0
+      - 0.06
+    modifiers:
+    - outside_backing
+    - high_visibility
+    source: 'Example: Israel''s July 2026 handover of the Zawtar al-Gharbiyeh pilot zone to the Lebanese army (TIMEP, 4 Dec
+      2026). Ranges are judgment. CAMEO 087 De-escalate military engagement.'
+  disarmament_step:
+    description: 'Verified handover, decommissioning or destruction of an armed group''s weapons by the group itself (the
+      actor) to a receiving body: Hamas or Palestinian Islamic Jihad under the Board of Peace sequence (police weapons, then
+      the factions'' weapons, then tunnels), or Hezbollah to the Lebanese army. Small: a symbolic or local handover. Medium:
+      one class of weapons in one area. Large: a broad handover of heavy weapons.'
+    cameo: 0873
+    goldstein: 9.0
+    base_success:
+    - 0.3
+    - 0.95
+    on_success:
+      self.munitions.rockets:
+      - -60
+      - -20
+      self.munitions.missiles:
+      - -3
+      - -1
+      self.munitions.drones:
+      - -8
+      - -2
+      self.cohesion:
+      - -0.4
+      - -0.1
+      self.standing:
+      - 0.1
+      - 0.3
+      self.domestic_support:
+      - -0.12
+      - 0.04
+    on_failure:
+      self.cohesion:
+      - -0.2
+      - 0
+    modifiers:
+    - outside_backing
+    - high_visibility
+    source: Disarmament sequence described by Nickolay Mladenov (AP, 4 Dec 2026); Lebanese army deployment in the first pilot
+      zone, July 2026 (TIMEP, 4 Dec 2026). Ranges are judgment. CAMEO 0873 Demobilize armed forces (closest code).
+  settlement_annexation_step:
+    description: 'Settlement and annexation measures by the Israeli government or Knesset: construction approvals, legalizing
+      outposts, declaring state land, or formal steps to apply Israeli law in the West Bank. Small: one outpost legalized
+      or a few hundred housing units. Medium: a large plan such as E1 advanced or several thousand units. Large: a law applying
+      sovereignty to an area. West Bank only.'
+    cameo: '1711'
+    goldstein: -9.2
+    base_success:
+    - 0.5
+    - 0.95
+    on_success:
+      shared.west_bank_settlement_index:
+      - 0.12
+      - 0.36
+      shared.west_bank_annexation_steps:
+      - 0.02
+      - 0.06
+      self.standing:
+      - -0.3
+      - -0.1
+      self.domestic_support:
+      - -0.04
+      - 0.08
+      target.domestic_support:
+      - -0.08
+      - 0
+    on_failure:
+      self.standing:
+      - -0.08
+      - 0
+    modifiers:
+    - outside_opposition
+    - outside_backing
+    - high_visibility
+    source: 'A large step adds about one annexation step and 6 points on the 0-100 settlement index (judgment). Context: Arab
+      states and the EU warn against annexation and President Trump has said he will not allow it (outside actor profiles);
+      4,402 Palestinians displaced by settler violence and access restrictions in Jan 2025-Oct 2026 (OCHA snapshot as of 31
+      Oct 2026). CAMEO 1711 Confiscate property.'
+  revenue_withholding:
+    description: 'Israel withholding or deducting the tax revenues it collects for the Palestinian Authority, or a donor suspending
+      budget support to the PA. Small: a targeted deduction. Medium: withholding a large share. Large: freezing all remaining
+      transfers. Lowers the target''s income until reversed; if Israel already withholds all clearance revenue, further steps
+      can only hit donor support and other transfers.'
+    cameo: '163'
+    fixed_target: pa
+    goldstein: -8.0
+    base_success:
+    - 0.8
+    - 1.0
+    on_success:
+      target.income_musd:
+      - -3
+      - -1
+      target.cohesion:
+      - -0.12
+      - -0.04
+      target.domestic_support:
+      - -0.08
+      - 0
+      self.standing:
+      - -0.08
+      - 0
+    modifiers:
+    - outside_opposition
+    - outside_backing
+    source: A large step removes about $50m of PA income per two weeks (judgment); Israel has withheld clearance revenues
+      since May 2025, nearly $6bn in all (World Bank 2026, cited in the Israel profile). CAMEO 163 Impose embargo, boycott,
+      or sanctions.
+  revenue_release:
+    description: 'Israel releasing withheld PA tax revenues or resuming transfers, or a donor resuming budget support. Small:
+      a one-off partial payment. Large: resuming full transfers and paying arrears. Raises the target''s income and cash.'
+    cameo: 085
+    fixed_target: pa
+    goldstein: 7.0
+    base_success:
+    - 0.7
+    - 1.0
+    on_success:
+      target.income_musd:
+      - 3
+      - 5
+      target.money_musd:
+      - 10
+      - 30
+      target.cohesion:
+      - 0
+      - 0.08
+      self.standing:
+      - 0
+      - 0.08
+    modifiers:
+    - outside_backing
+    source: Mirror of revenue_withholding; a large step pays about $500m of arrears (judgment). CAMEO 085 Ease economic sanctions,
+      boycott, embargo.
+  security_coordination_on:
+    description: 'The PA resuming or deepening security coordination with Israel in the West Bank: intelligence sharing and
+      arrests of militants. Wins the PA standing with Israel, the US and donors but costs it support at home. West Bank.'
+    cameo: '062'
+    goldstein: 7.4
+    base_success:
+    - 0.5
+    - 0.95
+    on_success:
+      self.standing:
+      - 0.04
+      - 0.12
+      self.domestic_support:
+      - -0.12
+      - -0.04
+    on_failure:
+      self.domestic_support:
+      - -0.04
+      - 0
+    modifiers:
+    - outside_backing
+    source: Effects are judgment. CAMEO 062 Cooperate militarily.
+  security_coordination_off:
+    description: The PA suspending security coordination with Israel, or Israel cutting it off. Popular among Palestinians
+      but costs the PA standing with Israel, the US and donors. West Bank.
+    cameo: '1212'
+    goldstein: -4.0
+    base_success:
+    - 0.8
+    - 1.0
+    on_success:
+      self.domestic_support:
+      - 0.04
+      - 0.12
+      self.standing:
+      - -0.12
+      - -0.04
+    modifiers:
+    - high_visibility
+    source: Effects are judgment. CAMEO 1212 Reject military cooperation.
+  arms_smuggling:
+    description: 'Acquiring weapons through smuggling or local manufacture: Hamas or Palestinian Islamic Jihad in Gaza or
+      the West Bank, or Hezbollah in Lebanon, including deliveries arranged by Iran, which are filed with the receiving group
+      as actor. Small: small arms and components. Medium: a few hundred rockets'' worth. Large: a major resupply.'
+    cameo: '150'
+    goldstein: -7.2
+    base_success:
+    - 0.05
+    - 0.6
+    cost:
+      money_musd: 1
+    on_success:
+      self.munitions.rockets:
+      - 20
+      - 60
+      self.standing:
+      - -0.04
+      - 0
+    on_failure:
+      self.standing:
+      - -0.04
+      - 0
+    modifiers:
+    - outside_backing
+    - target_forewarned
+    source: 'judgment: routes through Syria and from Sinai are largely closed since 2024-25 and Gaza groups rely on local
+      manufacture; Hezbollah is reported to be rebuilding (TIMEP, 4 Dec 2026). CAMEO 150 Demonstrate military or police power
+      (closest code for an arms build-up).'
+  prisoner_release:
+    description: 'Israel releasing Palestinian prisoners or detainees, usually under an exchange or a goodwill deal. Small:
+      a few dozen. Medium: about two hundred. Large: about a thousand. The October 2025 exchange freed about two thousand.'
+    cameo: 0841
+    goldstein: 7.0
+    base_success:
+    - 0.7
+    - 1.0
+    on_success:
+      shared.prisoners_held:
+      - -60
+      - -20
+      self.domestic_support:
+      - -0.08
+      - 0
+      self.standing:
+      - 0.04
+      - 0.12
+      target.domestic_support:
+      - 0.04
+      - 0.16
+    modifiers:
+    - outside_backing
+    - high_visibility
+    source: 'Phase one of the October 2025 deal: about 2,000 Palestinian prisoners, including 250 serving life sentences and
+      about 1,700 Gazans detained after 7 October 2023 (Wikipedia ''Gaza peace plan''). CAMEO 0841 Return, release person(s).'
+  ceasefire_declaration:
+    description: Declaring a truce or ceasefire, alone or jointly, or announcing compliance with one, by any party. Its value
+      depends on what follows; binding terms are agreed through offers.
+    cameo: 0871
+    goldstein: 9.0
+    base_success:
+    - 0.5
+    - 1.0
+    on_success:
+      self.standing:
+      - 0.04
+      - 0.12
+    on_failure:
+      self.standing:
+      - -0.04
+      - 0
+    modifiers:
+    - outside_backing
+    - high_visibility
+    source: Effects are judgment. CAMEO 0871 Declare truce, ceasefire.
+  negotiation:
+    description: Holding talks, directly where a channel exists (Israel and the PA, Hamas and the PA) or through mediators
+      (Egypt, Qatar, the US, Turkey, the Board of Peace), without yet making a formal offer.
+    cameo: '046'
+    goldstein: 7.0
+    base_success:
+    - 0.4
+    - 1.0
+    on_success:
+      self.standing:
+      - 0
+      - 0.06
+    modifiers:
+    - outside_backing
+    source: Effects are judgment. CAMEO 046 Engage in negotiation.
+  mediation_request:
+    description: Asking a third party to mediate or intervene, for example asking Egypt, Qatar, the US or the UN to broker
+      a deal or restrain the other side.
+    cameo: 028
+    goldstein: 4.0
+    base_success:
+    - 0.5
+    - 1.0
+    on_success:
+      self.standing:
+      - 0
+      - 0.04
+    modifiers:
+    - outside_backing
+    source: Effects are judgment. CAMEO 028 Appeal to others to engage in or accept mediation.
+  appeal_international_bodies:
+    description: 'Taking a case to international bodies: requests to the UN Security Council or General Assembly, complaints
+      to the ICC or ICJ, or appeals to UN agencies, usually by the PA and also by Israel or others. Small: a statement or
+      letter. Large: a major resolution or legal filing. Lowers the target''s standing.'
+    cameo: '115'
+    goldstein: -2.0
+    base_success:
+    - 0.3
+    - 0.9
+    on_success:
+      target.standing:
+      - -0.12
+      - -0.04
+      self.standing:
+      - 0
+      - 0.06
+    on_failure:
+      self.standing:
+      - -0.04
+      - 0
+    modifiers:
+    - outside_backing
+    - high_visibility
+    source: Effects are judgment. CAMEO 115 Bring lawsuit against.
+  legal_ruling:
+    description: 'A ruling or legal step by a court or prosecutor: ICC warrant requests or warrants, ICJ orders, opinions
+      or judgments, or national court rulings with international weight. Taken by the courts (icc_icj) or national judiciaries.
+      Lowers the standing of the side ruled against.'
+    cameo: '116'
+    goldstein: -2.0
+    base_success:
+    - 0.5
+    - 1.0
+    on_success:
+      target.standing:
+      - -0.4
+      - -0.12
+    modifiers:
+    - high_visibility
+    source: 'Precedents: ICC warrants for Benjamin Netanyahu and Yoav Gallant (21 Nov 2024); ICJ provisional measures in South
+      Africa v. Israel (2024) (Wikipedia). Standing ranges are judgment. CAMEO 116 Find guilty or liable (legally).'
+  information_campaign:
+    description: 'Public messaging aimed at opinion at home and abroad: media campaigns, releasing evidence, accusations,
+      incitement or calls to act, by any party.'
+    cameo: '112'
+    goldstein: -2.0
+    base_success:
+    - 0.3
+    - 0.9
+    on_success:
+      self.domestic_support:
+      - 0
+      - 0.08
+      self.standing:
+      - 0
+      - 0.04
+      target.standing:
+      - -0.08
+      - 0
+    on_failure:
+      self.standing:
+      - -0.04
+      - 0
+    modifiers:
+    - high_visibility
+    source: Effects are judgment. CAMEO 112 Accuse.
+  domestic_political_move:
+    description: 'A move in one''s own politics: coalition deals, calling or postponing elections, cabinet or leadership appointments,
+      legislation, internal votes, or reconciliation within one''s own camp. By any player.'
+    cameo: '010'
+    goldstein: 0.0
+    base_success:
+    - 0.3
+    - 0.9
+    on_success:
+      self.cohesion:
+      - 0
+      - 0.3
+      self.domestic_support:
+      - -0.12
+      - 0.2
+    on_failure:
+      self.cohesion:
+      - -0.2
+      - 0
+    modifiers:
+    - outside_backing
+    source: CAMEO has no code for domestic politics; coded 010 Make statement, not specified (Goldstein 0.0). Effects are
+      judgment.
+  governance_reform_step:
+    description: 'Institutional reform or a governance handover: PA reforms demanded by donors and the Gaza plan (finances,
+      prisoner payments, constitution, election law, succession), or Hamas handing administration to the technocratic committee.
+      Small: an announcement with a first step. Large: a structural change carried out.'
+    cameo: 083
+    goldstein: 5.0
+    base_success:
+    - 0.3
+    - 0.9
+    on_success:
+      self.standing:
+      - 0.04
+      - 0.16
+      self.cohesion:
+      - -0.08
+      - 0
+      self.domestic_support:
+      - -0.04
+      - 0.06
+    on_failure:
+      self.standing:
+      - -0.04
+      - 0
+    modifiers:
+    - outside_backing
+    - high_visibility
+    source: 'Example: Hamas dissolved its governing committee in July 2026 to make way for the NCAG (Wikipedia ''National
+      Committee for the Administration of Gaza''). Effects are judgment. CAMEO 083 Accede to requests or demands for political
+      reform.'
+  internal_crackdown:
+    description: 'Coercion of rivals or dissidents within one''s own society: Hamas executions or raids against clans, alleged
+      collaborators or Israel-backed militias; PA security campaigns against Hamas or Islamic Jihad cells in the West Bank;
+      arrests of opponents. Usually the intra-Palestinian arena. Small: arrests and a few killings. Medium: a campaign in
+      one area. Large: a sweeping crackdown or armed showdown.'
+    cameo: '175'
+    goldstein: -9.0
+    base_success:
+    - 0.3
+    - 0.9
+    cost:
+      money_musd: 0.2
+    on_success:
+      target_casualties.combatant:
+      - 0.8
+      - 2
+      target_casualties.civilian:
+      - 0.2
+      - 0.8
+      target.forces_active:
+      - -30
+      - -10
+      self.cohesion:
+      - 0.04
+      - 0.16
+      self.domestic_support:
+      - -0.12
+      - 0.04
+      self.standing:
+      - -0.12
+      - 0
+    on_failure:
+      self_casualties.combatant:
+      - 0.2
+      - 0.8
+      self.cohesion:
+      - -0.12
+      - 0
+    modifiers:
+    - superior_intelligence
+    - dense_urban
+    - outside_backing
+    - high_visibility
+    source: Per unit 1.9 killed (medium 9.5, large 47). The anti-Hamas insurgency in Gaza since 2024 has cost more than 70
+      militants, about 16 police and fighters and 15 civilians (Wikipedia 'Anti-Hamas insurgency in the Gaza Strip'); the
+      June 2007 Hamas-Fatah fighting killed at least 118 in a week (ICRC via Wikipedia 'Fatah-Hamas conflict'). CAMEO 175
+      Use tactics of violent repression.
+  communal_violence:
+    description: 'Violence by armed civilians against another community''s people, property and land: mainly attacks by Israeli
+      settlers on Palestinian villages, farmers and herders, and also crowd attacks by Palestinians on Israelis. Small: scattered
+      incidents. Medium: daily attacks across a region. Large: organized mass attacks on towns. West Bank only.'
+    cameo: '171'
+    goldstein: -9.2
+    base_success:
+    - 0.4
+    - 0.95
+    on_success:
+      target_casualties.civilian:
+      - 0.1
+      - 0.4
+      shared.west_bank_settlement_index:
+      - 0.02
+      - 0.06
+      target.domestic_support:
+      - -0.06
+      - 0
+    modifiers:
+    - dense_urban
+    - outside_opposition
+    - high_visibility
+    source: 'Per unit 0.25 killed (medium 1.25, large 6). OCHA snapshot as of 31 Oct 2026: 4,157 settler attacks causing casualties
+      or damage in Jan 2025-Oct 2026 (7.4 a day in 2026 per OCHA, 22 Oct 2026); 25 Palestinians killed by settlers and 17
+      by settlers or forces; 4,402 displaced by settler violence and access restrictions. CAMEO 171 Seize or damage property.'
+  sanctions:
+    description: 'Economic or diplomatic penalties imposed by a state or bloc: EU or US sanctions on settlers, officials or
+      groups, trade measures, arms embargoes, the US blockade and sanctions on Iran, or Israeli financial measures against
+      PA officials. Small: individual designations. Medium: measures on a sector. Large: broad trade or financial measures.
+      Lowers the target''s income and standing.'
+    cameo: '163'
+    goldstein: -8.0
+    base_success:
+    - 0.5
+    - 1.0
+    on_success:
+      target.income_musd:
+      - -3
+      - -1
+      target.standing:
+      - -0.2
+      - -0.04
+    modifiers:
+    - outside_backing
+    - high_visibility
+    source: 'Examples: EU sanctions on violent settlers, May 2026 (Wikipedia ''Israel-European Union relations''); US sanctions
+      on the ICC, February 2025 and October 2026; US blockade of Iranian ports, 2026. Ranges are judgment. CAMEO 163 Impose
+      embargo, boycott, or sanctions.'
+  financial_aid:
+    description: 'Money given to another actor: Gulf, EU or US budget support or reconstruction funds for the PA, Gaza or
+      Lebanon; Iranian funding of Hezbollah, Hamas or Islamic Jihad; Qatari grants. Small: about $10 million. Medium: about
+      $50 million. Large: about $250 million.'
+    cameo: '071'
+    goldstein: 7.4
+    base_success:
+    - 0.7
+    - 1.0
+    cost:
+      money_musd: 10
+    on_success:
+      target.money_musd:
+      - 8
+      - 10
+      target.cohesion:
+      - 0
+      - 0.04
+    modifiers:
+    - outside_backing
+    source: 'Scale anchors: Iranian funds to Hezbollah about $1bn in 2025 (Wikipedia ''Hezbollah''); Board of Peace pledges
+      about $17bn by May 2026 (Wikipedia ''Board of Peace''). CAMEO 071 Provide economic aid.'
+  other:
+    description: Any action that fits no other category; its effects are small and bounded.
+    cameo: '010'
+    goldstein: 0.0
+    base_success:
+    - 0.2
+    - 0.8
+    on_success:
+      self.standing:
+      - -0.04
+      - 0.04
+    source: CAMEO 010 Make statement, not specified (Goldstein 0.0); effects are judgment.
+  diplomacy_offer:
+    description: A formal offer sent to another actor through a channel; recorded for each offer.
+    cameo: '030'
+    goldstein: 4.0
+    base_success:
+    - 1
+    - 1
+    source: CAMEO 030 Express intent to cooperate.
+  diplomacy_accept:
+    description: Acceptance of an offer; recorded for each acceptance.
+    cameo: '057'
+    goldstein: 8.0
+    base_success:
+    - 1
+    - 1
+    source: CAMEO 057 Sign formal agreement.
+  diplomacy_reject:
+    description: Rejection of an offer; recorded for each rejection.
+    cameo: '120'
+    goldstein: -4.0
+    base_success:
+    - 1
+    - 1
+    source: CAMEO 120 Reject, not specified.
+modifiers:
+  dense_urban:
+    target_casualties.civilian: 1.5
+  precision:
+    target_casualties.civilian: 0.6
+    p_success: 0.05
+  evacuation_warnings:
+    target_casualties.civilian: 0.7
+    target_casualties.combatant: 0.85
+  surprise:
+    p_success: 0.15
+    target_casualties.civilian: 1.4
+    target_casualties.combatant: 1.4
+  target_forewarned:
+    p_success: -0.15
+    target_casualties.civilian: 0.7
+    target_casualties.combatant: 0.7
+  prepared_defenses:
+    p_success: -0.1
+    self_casualties.combatant: 1.5
+  saturation_salvo:
+    p_success: 0.1
+    target.munitions.interceptors: 1.5
+    target_casualties.civilian: 1.3
+  thin_air_defense:
+    target_casualties.civilian: 2.0
+    target_casualties.combatant: 1.5
+    target.munitions.interceptors: 0.5
+  superior_intelligence:
+    p_success: 0.15
+  outside_backing:
+    p_success: 0.1
+  outside_opposition:
+    p_success: -0.1
+    self.standing: 1.5
+  high_visibility:
+    self.standing: 2.0
+    target.standing: 2.0
+  fragile_population:
+    shared.gaza_humanitarian: 1.5
+    target_casualties.civilian: 1.5
+intel:
+  israel:
+    hamas: 0.65
+    pa: 0.8
+    pij: 0.65
+    hezbollah: 0.7
+    iran: 0.6
+    houthis: 0.35
+    gaza_militias: 0.9
+    isf: 0.9
+    settlers: 0.5
+  hamas:
+    israel: 0.15
+    pa: 0.4
+    pij: 0.7
+    gaza_militias: 0.5
+    hezbollah: 0.3
+    iran: 0.3
+  pa:
+    israel: 0.25
+    hamas: 0.35
+    pij: 0.3
+    gaza_militias: 0.35
+    settlers: 0.25
+direct_channels:
+- - israel
+  - pa
+- - hamas
+  - pa
+mediators:
+- egypt
+- qatar
+- us
+- turkey
+- board_of_peace
+random_events:
+- id: leader_health_israel
+  p: 0.00197
+  description: Israel's prime minister suffers a serious health crisis that forces him out of office.
+  leadership_actor: israel
+  effects:
+    israel.cohesion:
+    - -8
+    - -3
+- id: leader_health_hamas
+  p: 0.00137
+  description: Hamas's political bureau chairman dies or is disabled by illness.
+  leadership_actor: hamas
+  effects:
+    hamas.cohesion:
+    - -6
+    - -2
+- id: leader_health_pa
+  p: 0.00807
+  description: The PA president dies or is incapacitated, opening a succession struggle.
+  leadership_actor: pa
+  effects:
+    pa.cohesion:
+    - -12
+    - -5
+- id: coalition_crisis_israel
+  p: 0.03025
+  description: 'A coalition crisis in Israel: a partner threatens to quit, or a key Knesset vote fails.'
+  effects:
+    israel.cohesion:
+    - -8
+    - -3
+    israel.domestic_support:
+    - -3
+    - 0
+- id: mass_protests_israel
+  p: 0.02273
+  description: Mass protests in Israel against the government over the October 7 inquiry, conscription, the war or the cost
+    of living.
+  effects:
+    israel.domestic_support:
+    - -4
+    - -1
+    israel.cohesion:
+    - -2
+    - 0
+- id: unrest_west_bank
+  p: 0.01946
+  description: Street protests and clashes in West Bank cities, aimed at the PA over unpaid salaries and arrests, or at Israeli
+    forces.
+  effects:
+    pa.domestic_support:
+    - -4
+    - -1
+    pa.cohesion:
+    - -3
+    - 0
+- id: pa_fiscal_crisis
+  p: 0.01946
+  description: 'A PA fiscal crunch: salaries go unpaid, or banks restrict shekel transfers.'
+  effects:
+    pa.money_musd:
+    - -80
+    - -30
+    pa.cohesion:
+    - -4
+    - -1
+    pa.domestic_support:
+    - -3
+    - -1
+- id: economic_shock_israel
+  p: 0.00855
+  description: 'An economic shock in Israel: a credit downgrade, an energy price spike or a market sell-off.'
+  effects:
+    israel.domestic_support:
+    - -3
+    - -1
+    israel.money_musd:
+    - -300
+    - -100
+- id: holy_site_incident
+  p: 0.02631
+  description: A confrontation at Al-Aqsa and the Temple Mount (worship restrictions, a minister's visit or police raids)
+    inflames Palestinian and Arab opinion.
+  perpetrator: israel
+  effects:
+    casualties.west_bank.palestinian.civilian:
+    - 0
+    - 3
+    hamas.domestic_support:
+    - 1
+    - 3
+    pa.domestic_support:
+    - -2
+    - 0
+    israel.standing:
+    - -2
+    - -0.5
+- id: regional_crisis_elsewhere
+  p: 0.04525
+  description: A crisis elsewhere in the region (the Strait of Hormuz, the Red Sea, Syria or Iraq) draws outside powers' attention
+    and raises oil prices.
+- id: us_iran_flareup
+  p: 0.02273
+  description: US and Iranian forces exchange strikes around the Gulf or the Strait of Hormuz.
+  perpetrator: us
+  effects:
+    casualties.regional.iranian.combatant:
+    - 2
+    - 25
+    iran.money_musd:
+    - -150
+    - -30
+    iran.cohesion:
+    - -2
+    - 0
+- id: mass_casualty_attack
+  p: 0.0032
+  description: A mass-casualty attack by a Palestinian cell inside Israel or the West Bank, claimed by or attributed to Hamas.
+  perpetrator: hamas
+  effects:
+    casualties.west_bank.israeli.civilian:
+    - 10
+    - 30
+    hamas.standing:
+    - -5
+    - -2
+- id: gaza_mass_casualty_incident
+  p: 0.01362
+  description: Israeli fire kills a crowd of civilians in Gaza, near the yellow line or an aid point, without a decision by
+    the leadership.
+  perpetrator: israel
+  effects:
+    casualties.gaza.palestinian.civilian:
+    - 8
+    - 25
+    israel.standing:
+    - -3
+    - -1
+- id: gaza_humanitarian_shock
+  p: 0.03463
+  description: Storms, flooded tent camps, a disease outbreak or a breakdown in aid delivery worsen conditions in Gaza.
+  effects:
+    shared.gaza_humanitarian:
+    - -5
+    - -2
+- id: settler_rampage
+  p: 0.02631
+  description: Israeli settlers carry out a mass attack on a Palestinian town or village in the West Bank.
+  perpetrator: settlers
+  effects:
+    casualties.west_bank.palestinian.civilian:
+    - 1
+    - 4
+    shared.west_bank_settlement_index:
+    - 0.1
+    - 0.4
+    pa.domestic_support:
+    - -2
+    - 0
+    israel.standing:
+    - -2
+    - -0.5
+- id: hamas_internal_rift
+  p: 0.01643
+  description: A public rift opens between Hamas's leaders abroad and its commanders in Gaza, for example over disarmament
+    terms.
+  effects:
+    hamas.cohesion:
+    - -6
+    - -2
+- id: iran_nuclear_alarm
+  p: 0.00623
+  description: Reports that Iran is rebuilding enrichment or weapons capacity raise pressure for new strikes.
+  effects:
+    iran.standing:
+    - -4
+    - -1
+killing_top_leader_p:
+  small: 0.0
+  medium: 0.05
+  large: 0.3
+cohesion_threshold: 20
+election_basis:
+  hamas: cohesion
+cohesion_after_change: 50
+offer_expiry_turns: 2
+violation_standing_penalty: 4
+violation_trust_penalty: 10
+ended_after_violations: 3
+trust_gain_per_turn: 1
+humanitarian_per_100_trucks: 0.35
+mobilized_cost_musd_per_1000: 3
+outside_gift_caps:
+  money_musd: 1000
+  munitions: 2000
+  aid_trucks_per_day: 600
+max_income_musd:
+  pa: 180
+regime_window: 3
+final_window: 6
+thresholds:
+  gaza:
+    major_war: 400
+    armed_conflict: 80
+    unstable_calm: 5
+  west_bank:
+    major_war: 75
+    armed_conflict: 12
+    unstable_calm: 2
+  intra_palestinian:
+    major_war: 40
+    armed_conflict: 8
+    unstable_calm: 1
+  regional:
+    major_war: 300
+    armed_conflict: 20
+    unstable_calm: 3
+threshold_sources:
+  gaza: 'Gaza Health Ministry figures. Major war (400): 7 Oct 2023-19 Jan 2025 averaged about 1,400 killed per two weeks (46,913
+    killed; LBC, 19 Jan 2025). Armed conflict (80): an 11-day round like May 2021 (256 killed in Gaza; UN via Wikipedia) averages
+    about 85 over a six-week window. Unstable calm (5): the October 2025 ceasefire averages about 57 per two weeks (1,735
+    killed by 2 Dec 2026; palsawa); quiet years before 2023 stayed below 5 outside short rounds (judgment).'
+  west_bank: 'OCHA West Bank snapshot as of 31 Oct 2026: Palestinians killed by Israeli forces or settlers 506 in 2023, 499
+    in 2024, 240 in 2025, 98 in Jan-Oct 2026; Israelis killed 28, 22, 17 and 6. Major war (75): Operation Defensive Shield,
+    497 Palestinians killed 1 Mar-7 May 2002 (UN) plus about 130 Israelis in March 2002 (Wikipedia ''Second Intifada''), about
+    140 per two weeks. Armed conflict (12): 2023-24 averaged about 20 per two weeks. Unstable calm (2): 2026 averages about
+    5; 2019-20 (35 and 26 killed a year) averaged about 1.'
+  intra_palestinian: 'Major war (40): the June 2007 Hamas-Fatah fighting in Gaza, at least 118 killed in one week (ICRC via
+    Wikipedia ''Fatah-Hamas conflict''). Armed conflict (8): January 2006-May 2007, over 600 killed (Palestinian Independent
+    Commission for Citizens'' Rights via Reuters, cited by Wikipedia), about 16 per two weeks. Unstable calm (1): the anti-Hamas
+    insurgency in Gaza since 2024, about 100 killed in two years (Wikipedia ''Anti-Hamas insurgency in the Gaza Strip''),
+    about 2 per two weeks.'
+  regional: 'Major war (300): Lebanon 15 Sep-27 Nov 2024, 3,402 killed (about 650 per two weeks; Lebanese health ministry
+    via L''Orient-Le Jour, 4 Dec 2024); Iran June 2025, about 1,060 killed in 12 days (Iranian officials via AP) and 28 in
+    Israel; Iran 28 Feb-7 Apr 2026, 3,636 killed (HRANA via Wikipedia ''Casualties of the 2026 Iran war''). Armed conflict
+    (20): Hezbollah-Israel exchanges 8 Oct 2023-15 Sep 2024, 645 killed in Lebanon (about 26 per two weeks; Lebanese health
+    ministry). Unstable calm (3): Lebanon after the November 2024 truce, 331 killed in about a year (about 13 per two weeks;
+    Wikipedia ''Hezbollah armed strength''); the Israel-Lebanon border before October 2023 was near zero.'
+succession:
+  israel:
+    leader_killed:
+    - - israel/eisenkot_government
+      - 0.5
+    - - israel/unity_government
+      - 0.4
+    - - israel/right_wing_government
+      - 0.1
+    leader_health:
+    - - israel/eisenkot_government
+      - 0.55
+    - - israel/unity_government
+      - 0.35
+    - - israel/right_wing_government
+      - 0.1
+    election_loss:
+    - - israel/eisenkot_government
+      - 0.6
+    - - israel/unity_government
+      - 0.25
+    - - israel/right_wing_government
+      - 0.15
+    cohesion_collapse:
+    - - israel/unity_government
+      - 0.45
+    - - israel/eisenkot_government
+      - 0.4
+    - - israel/right_wing_government
+      - 0.15
+  hamas:
+    leader_killed:
+    - - hamas/external_leadership
+      - 0.5
+    - - hamas/gaza_military_wing
+      - 0.35
+    - - hamas/fragmented_command
+      - 0.15
+    leader_health:
+    - - hamas/external_leadership
+      - 0.6
+    - - hamas/gaza_military_wing
+      - 0.3
+    - - hamas/fragmented_command
+      - 0.1
+    election_loss:
+    - - hamas/external_leadership
+      - 0.65
+    - - hamas/main
+      - 0.25
+    - - hamas/gaza_military_wing
+      - 0.1
+    cohesion_collapse:
+    - - hamas/fragmented_command
+      - 0.5
+    - - hamas/gaza_military_wing
+      - 0.3
+    - - hamas/external_leadership
+      - 0.1
+    - - hamas/main
+      - 0.1
+  pa:
+    leader_killed:
+    - - pa/al_sheikh_interim
+      - 0.5
+    - - pa/contested_succession
+      - 0.4
+    - - pa/barghouti_aligned
+      - 0.1
+    leader_health:
+    - - pa/al_sheikh_interim
+      - 0.6
+    - - pa/contested_succession
+      - 0.3
+    - - pa/barghouti_aligned
+      - 0.1
+    election_loss:
+    - - pa/barghouti_aligned
+      - 0.6
+    - - pa/contested_succession
+      - 0.3
+    - - pa/al_sheikh_interim
+      - 0.1
+    cohesion_collapse:
+    - - pa/contested_succession
+      - 0.6
+    - - pa/al_sheikh_interim
+      - 0.25
+    - - pa/barghouti_aligned
+      - 0.15

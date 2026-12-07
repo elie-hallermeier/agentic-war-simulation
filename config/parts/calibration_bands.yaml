@@ -1,0 +1,45 @@
+# Killed per two-week period, by category and scale. The expected value of each category in rules
+# (sum of the midpoints of its on_success target_casualties ranges x scale multiplier, with small 1,
+# medium 5 and large 25) must fall inside its band:
+#   airstrikes:       26 per unit  -> small 26, medium 130, large 650
+#   ground_operation: 15 per unit  -> small 15, medium 75,  large 375
+#   rocket_fire:      0.3 per unit -> small 0.3, medium 1.5, large 7.5
+airstrikes:
+  small:
+    low: 5
+    high: 60
+    source: "A few strikes in two weeks. Gaza under the October 2025 ceasefire: 1,488 killed in the first year from all causes, about 57 per two weeks (Gaza Health Ministry via Times of Israel, 11 Oct 2026, https://www.timesofisrael.com/liveblog_entry/hamas-run-health-ministry-1488-killed-in-gaza-since-ceasefire-began-a-year-ago/); Lebanon after the November 2024 truce: 331 killed in about a year, about 13 per two weeks (Wikipedia 'Hezbollah armed strength')."
+  medium:
+    low: 60
+    high: 300
+    source: "A short, intense round. Gaza, May 2021: at least 256 killed in 11 days (UN via Wikipedia '2021 Israel-Palestine crisis'); Gaza, May 2023: 33 killed in 4 days of strikes on PIJ (Wikipedia 'May 2023 Gaza-Israel clashes')."
+  large:
+    low: 400
+    high: 1600
+    source: "A full air campaign. Gaza 7 Oct 2023-19 Jan 2025: 46,913 killed, about 1,400 per two weeks together with ground operations (Gaza Health Ministry via LBC, 19 Jan 2025, https://www.lbcgroup.tv/news/israelgazawar/832016/gaza-health-ministry-says-war-death-toll-at-46913/en); Lebanon 15 Sep-27 Nov 2024: 3,402 killed, about 650 per two weeks (Lebanese health ministry via L'Orient-Le Jour, 4 Dec 2024); Iran 28 Feb-7 Apr 2026: 3,636 killed, about 1,300 per two weeks (HRANA via Wikipedia 'Casualties of the 2026 Iran war')."
+ground_operation:
+  small:
+    low: 2
+    high: 40
+    source: "Raids and fire on people near Israeli lines in Gaza, part of the ceasefire-era level of about 57 killed per two weeks from all causes (Gaza Health Ministry via Times of Israel, 11 Oct 2026)."
+  medium:
+    low: 30
+    high: 200
+    source: "judgment: a brigade-level operation in one area of Gaza, between the ceasefire level (about 57 per two weeks from all causes) and the full-war level (about 1,400)."
+  large:
+    low: 150
+    high: 900
+    source: "A multi-division offensive. Gaza 2023-25: about 1,400 killed per two weeks from combined air and ground operations (Gaza Health Ministry via LBC, 19 Jan 2025); IDF estimate of 22,000-24,000 combatants killed, much of it in ground fighting (Times of Israel, 29 Jan and 11 Oct 2026, https://www.timesofisrael.com/idf-believes-70000-gazans-killed-in-war-as-claimed-by-hamas/)."
+rocket_fire:
+  small:
+    low: 0
+    high: 2
+    source: "Sporadic launches or one barrage of around a hundred rockets rarely kill in Israel: about 3 deaths per 1,000 rockets in May 2021 and 2 per 1,000 in May 2023 (Wikipedia '2021 Israel-Palestine crisis' and 'May 2023 Gaza-Israel clashes')."
+  medium:
+    low: 0
+    high: 6
+    source: "A short round of several hundred to a thousand rockets. May 2023: over 938 rockets (IDF), 2 killed in Israel (Wikipedia 'May 2023 Gaza-Israel clashes')."
+  large:
+    low: 2
+    high: 25
+    source: "A sustained campaign of thousands. May 2021: about 4,360 rockets in 11 days, 13-15 killed in Israel (Wikipedia '2021 Israel-Palestine crisis')."

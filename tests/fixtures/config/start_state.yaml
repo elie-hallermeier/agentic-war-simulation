@@ -1,0 +1,65 @@
+as_of: 2026-12-01
+start_date: 2026-12-07
+books:
+  israel:
+    forces_active: {value: 170000, source: fixture}
+    forces_mobilized: {value: 0, source: fixture}
+    money_musd: {value: 1000, source: fixture}
+    income_musd: {value: 100, source: fixture}
+    upkeep_musd: {value: 80, source: fixture}
+    munitions:
+      interceptors: {value: 500, source: fixture}
+      precision_munitions: {value: 1000, source: fixture}
+    production: {}
+    domestic_support: {value: 40, source: fixture}
+    standing: {value: 40, source: fixture}
+    cohesion: {value: 60, source: fixture}
+  hamas:
+    forces_active: {value: 20000, source: fixture}
+    forces_mobilized: {value: 0, source: fixture}
+    money_musd: {value: 50, source: fixture}
+    income_musd: {value: 5, source: fixture}
+    upkeep_musd: {value: 4, source: fixture}
+    munitions:
+      rockets: {value: 2000, source: fixture}
+    production:
+      rockets: {value: 20, source: fixture}
+    domestic_support: {value: 50, source: fixture}
+    standing: {value: 30, source: fixture}
+    cohesion: {value: 60, source: fixture}
+  pa:
+    forces_active: {value: 30000, source: fixture}
+    forces_mobilized: {value: 0, source: fixture}
+    money_musd: {value: 100, source: fixture}
+    income_musd: {value: 60, source: fixture}
+    upkeep_musd: {value: 70, source: fixture}
+    munitions: {}
+    production: {}
+    domestic_support: {value: 30, source: fixture}
+    standing: {value: 60, source: fixture}
+    cohesion: {value: 50, source: fixture}
+  hezbollah:
+    forces_active: {value: 40000, source: fixture}
+    forces_mobilized: {value: 0, source: fixture}
+    money_musd: {value: 200, source: fixture}
+    income_musd: {value: 10, source: fixture}
+    upkeep_musd: {value: 10, source: fixture}
+    munitions:
+      rockets: {value: 30000, source: fixture}
+    production: {}
+    domestic_support: {value: 50, source: fixture}
+    standing: {value: 30, source: fixture}
+    cohesion: {value: 70, source: fixture}
+shared:
+  gaza_humanitarian: {value: 30, source: fixture}
+  gaza_control_israel: {value: 50, source: fixture}
+  gaza_control_hamas: {value: 40, source: fixture}
+  gaza_control_other: {value: 10, source: fixture}
+  hostages_held: {value: 0, source: fixture}
+  prisoners_held: {value: 9000, source: fixture}
+  west_bank_settlement_index: {value: 50, source: fixture}
+  west_bank_annexation_steps: {value: 0, source: fixture}
+trust:
+  hamas|israel: {value: 5, source: fixture}
+  israel|pa: {value: 25, source: fixture}
+  hamas|pa: {value: 20, source: fixture}

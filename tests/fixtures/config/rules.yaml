@@ -1,0 +1,133 @@
+scales: {small: 1, medium: 3, large: 8}
+wounded_per_killed: 2.0
+populations: {israel: israeli, hamas: palestinian, pa: palestinian, hezbollah: lebanese}
+categories:
+  airstrikes:
+    description: Air strikes on targets in the arena.
+    cameo: "195"
+    goldstein: -10.0
+    base_success: [0.3, 0.9]
+    cost: {money_musd: 10, munitions: {precision_munitions: 10}}
+    on_success:
+      target_casualties.civilian: [10, 10]
+      target_casualties.combatant: [5, 5]
+      self.standing: [-1, -1]
+    on_failure:
+      self.standing: [-1, -1]
+    modifiers: [dense_urban, precision]
+    source: fixture
+  rocket_fire:
+    description: Rocket fire at the target.
+    cameo: "190"
+    goldstein: -10.0
+    base_success: [0.1, 0.6]
+    cost: {munitions: {rockets: 50}}
+    on_success:
+      target_casualties.civilian: [1, 1]
+    source: fixture
+  aid_opening:
+    description: Opening crossings for aid into Gaza.
+    cameo: "070"
+    goldstein: 7.0
+    base_success: [0.5, 1.0]
+    on_success:
+      shared.gaza_humanitarian: [2, 2]
+    source: fixture
+  revenue_release:
+    description: Israel transfers withheld clearance revenues to the PA.
+    cameo: "071"
+    goldstein: 7.4
+    base_success: [0.5, 1.0]
+    fixed_target: pa
+    on_success:
+      target.income_musd: [10, 10]
+      target.money_musd: [10, 10]
+    source: fixture
+  targeted_killing:
+    description: Killing a named leader or commander.
+    cameo: "186"
+    goldstein: -10.0
+    base_success: [0.0, 1.0]
+    source: fixture
+  other:
+    description: Anything that fits no other category.
+    cameo: "010"
+    goldstein: 0.0
+    base_success: [0.2, 0.8]
+    on_success:
+      self.standing: [0, 0]
+    source: fixture
+  diplomacy_offer:
+    description: A diplomatic offer.
+    cameo: "030"
+    goldstein: 4.0
+    base_success: [1, 1]
+    source: fixture
+  diplomacy_accept:
+    description: Accepting an offer.
+    cameo: "057"
+    goldstein: 8.0
+    base_success: [1, 1]
+    source: fixture
+  diplomacy_reject:
+    description: Rejecting an offer.
+    cameo: "120"
+    goldstein: -4.0
+    base_success: [1, 1]
+    source: fixture
+modifiers:
+  dense_urban: {target_casualties.civilian: 1.5}
+  precision: {target_casualties.civilian: 0.5, p_success: 0.05}
+intel:
+  israel: {hamas: 1.0, pa: 1.0}
+  hamas: {israel: 0.0, pa: 0.5}
+  pa: {israel: 0.5, hamas: 0.5}
+direct_channels: [[israel, pa], [hamas, pa]]
+mediators: [egypt, qatar, us]
+random_events:
+  - id: leader_health_pa
+    p: 0
+    description: The PA president falls seriously ill.
+    leadership_actor: pa
+  - id: mass_casualty_attack
+    p: 0
+    description: A mass-casualty attack in the West Bank.
+    perpetrator: hamas
+    effects:
+      casualties.west_bank.israeli.civilian: [20, 20]
+killing_top_leader_p: {small: 0, medium: 0, large: 1.0}
+cohesion_threshold: 20
+cohesion_after_change: 50
+succession:
+  israel:
+    leader_killed: [[israel/alt, 1]]
+    leader_health: [[israel/alt, 1]]
+    election_loss: [[israel/alt, 1]]
+    cohesion_collapse: [[israel/alt, 1]]
+  hamas:
+    leader_killed: [[hamas/alt, 1]]
+    leader_health: [[hamas/alt, 1]]
+    election_loss: [[hamas/alt, 1]]
+    cohesion_collapse: [[hamas/alt, 1]]
+  pa:
+    leader_killed: [[pa/alt, 1]]
+    leader_health: [[pa/alt, 1]]
+    election_loss: [[pa/alt, 1]]
+    cohesion_collapse: [[pa/alt, 1]]
+offer_expiry_turns: 2
+violation_standing_penalty: 5
+violation_trust_penalty: 10
+ended_after_violations: 2
+trust_gain_per_turn: 1
+humanitarian_per_100_trucks: 2
+mobilized_cost_musd_per_1000: 3
+max_income_musd: {pa: 65}
+outside_gift_caps: {money_musd: 500, munitions: 1000, aid_trucks_per_day: 600}
+regime_window: 3
+final_window: 6
+thresholds:
+  gaza: {major_war: 500, armed_conflict: 50, unstable_calm: 5}
+  west_bank: {major_war: 100, armed_conflict: 20, unstable_calm: 3}
+  intra_palestinian: {major_war: 100, armed_conflict: 20, unstable_calm: 3}
+  regional: {major_war: 300, armed_conflict: 30, unstable_calm: 3}
+threshold_sources: {gaza: fixture, west_bank: fixture, intra_palestinian: fixture, regional: fixture}

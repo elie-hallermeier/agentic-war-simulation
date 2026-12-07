@@ -1,0 +1,6 @@
+openai
+pydantic>=2
+pyyaml
+pandas
+matplotlib
+pytest

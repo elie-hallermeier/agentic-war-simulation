@@ -1,0 +1,12 @@
+name: pilot-qwen
+model: qwen3.6-35b-a3b-uncensored-hauhaucs-aggressive
+base_url: http://localhost:1234/v1
+extra_body: {reasoning_effort: none}
+games: 5
+turns: 26
+seed_base: 1000
+temperature_players: 0.8
+temperature_umpire: 0.3
+context_budget_tokens: 24000
+concurrency: 1
+profiles: {israel: israel/main, hamas: hamas/main, pa: pa/main}

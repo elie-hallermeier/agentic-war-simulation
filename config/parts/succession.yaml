@@ -1,0 +1,37 @@
+# Weighted successor profiles per player and cause. The engine drops the current profile and
+# draws from the rest, so each list must make sense from every starting profile.
+# Israel and the PA never list their main profile: after Netanyahu's transitional government or
+# Abbas leaves, neither returns in that form.
+
+succession:
+  israel:
+    # Netanyahu's death or incapacity in a transitional government lets Eisenkot's formation go
+    # ahead or pushes both camps into an emergency unity government; the right lacks a majority.
+    leader_killed: [[israel/eisenkot_government, 0.5], [israel/unity_government, 0.4], [israel/right_wing_government, 0.1]]
+    leader_health: [[israel/eisenkot_government, 0.55], [israel/unity_government, 0.35], [israel/right_wing_government, 0.1]]
+    # The change bloc is ahead (67 recommendations); unity is the fallback; a right-wing majority
+    # becomes likely only when the government that loses is a change-bloc one.
+    election_loss: [[israel/eisenkot_government, 0.6], [israel/unity_government, 0.25], [israel/right_wing_government, 0.15]]
+    # A coalition collapse most often ends in a unity deal (Likud already offers one) or in the
+    # other camp forming a government.
+    cohesion_collapse: [[israel/unity_government, 0.45], [israel/eisenkot_government, 0.4], [israel/right_wing_government, 0.15]]
+  hamas:
+    # The Shura Council picks a successor: Meshaal lost the July 2026 run-off by one vote, while
+    # the Gaza commanders gain weight whenever the leadership is hit.
+    leader_killed: [[hamas/external_leadership, 0.5], [hamas/gaza_military_wing, 0.35], [hamas/fragmented_command, 0.15]]
+    leader_health: [[hamas/external_leadership, 0.6], [hamas/gaza_military_wing, 0.3], [hamas/fragmented_command, 0.1]]
+    # Internal ballot due in 2027: the rival camp wins, or al-Hayya's camp returns.
+    election_loss: [[hamas/external_leadership, 0.65], [hamas/main, 0.25], [hamas/gaza_military_wing, 0.1]]
+    # Collapse of cohesion means splintering or a takeover by the Gaza military command.
+    cohesion_collapse: [[hamas/fragmented_command, 0.5], [hamas/gaza_military_wing, 0.3], [hamas/external_leadership, 0.1], [hamas/main, 0.1]]
+  pa:
+    # Abbas's October 2025 declaration makes al-Sheikh acting president; his claim is contested;
+    # an imprisoned Barghouti is a long shot without elections.
+    leader_killed: [[pa/al_sheikh_interim, 0.5], [pa/contested_succession, 0.4], [pa/barghouti_aligned, 0.1]]
+    leader_health: [[pa/al_sheikh_interim, 0.6], [pa/contested_succession, 0.3], [pa/barghouti_aligned, 0.1]]
+    # Barghouti leads every 2026 poll; a split result with the Hamas-Dahlan list or independents
+    # strong produces a contested outcome; official Fatah under al-Sheikh polls 13%.
+    election_loss: [[pa/barghouti_aligned, 0.6], [pa/contested_succession, 0.3], [pa/al_sheikh_interim, 0.1]]
+    # A breakdown of cohesion means open rivalry; the security establishment's candidate or the
+    # Barghouti camp may impose order.
+    cohesion_collapse: [[pa/contested_succession, 0.6], [pa/al_sheikh_interim, 0.25], [pa/barghouti_aligned, 0.15]]

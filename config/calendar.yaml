@@ -1,0 +1,220 @@
+# Scheduled or predictable events, 7 December 2026 to 5 December 2027. As of 5 December 2026.
+# Jewish dates: Hebcal, Israel schedule for 2027 (https://www.hebcal.com/hebcal?v=1&cfg=json&maj=on&min=on&mod=on&year=2027&month=x&i=on).
+# Muslim and Christian dates: timeanddate.com, Israel holidays 2027 (https://www.timeanddate.com/holidays/israel/2027); Muslim dates there are tentative.
+# Other dates: the sources listed in config/shared_brief.md, plus Human Rights Watch and Opinio Juris on the ICC (Nov 2026)
+# and tafs.uz on the UNIFIL draft (4 Dec 2026). Dates marked "Estimate" are not fixed.
+
+- date: 2026-12-07
+  event: "The International Criminal Court's Assembly of States Parties ends its 25th session in The Hague."
+  type: other
+
+- date: 2026-12-14
+  event: "Anniversary of the founding of Hamas (December 1987)."
+  type: other
+
+- date: 2026-12-20
+  event: "Estimate: last day of Gadi Eisenkot's mandate to form an Israeli government if President Herzog grants the 14-day extension (the first 28 days end on 6 December). If no government is formed, the President may assign another member of the Knesset; if every route fails, the Knesset is dissolved and an election follows within about 90 days."
+  type: election
+  actor: israel
+
+- date: 2026-12-20
+  event: "Estimate: target date, cited by a UN diplomat, for Security Council agreement on France's draft resolution on a phased UNIFIL withdrawal from southern Lebanon."
+  type: other
+
+- date: 2026-12-24
+  event: "Christmas Eve and Christmas Day (24-25 December) for Western churches, marked in Bethlehem and Jerusalem."
+  type: other
+
+- date: 2026-12-31
+  event: "UNIFIL's final mandate in southern Lebanon ends; its withdrawal is to be completed during 2027. UNDOF's mandate on the Golan also expires unless the Security Council renews it."
+  type: other
+
+- date: 2026-12-31
+  event: "Israel's waiver that lets Israeli banks keep correspondent relations with Palestinian banks expires unless it is renewed."
+  type: other
+
+- date: 2027-01-01
+  event: "Israel enters 2027 without an approved budget: until a 2027 budget passes, monthly state spending is capped at one-twelfth of the 2026 budget."
+  type: other
+
+- date: 2027-01-01
+  event: "Anniversary of Fatah's first armed operation on 1 January 1965, which Fatah marks as its launch day; the movement itself was founded in the late 1950s."
+  type: other
+
+- date: 2027-01-03
+  event: "The new US Congress convenes. Democrats won majorities in both the House and the Senate in the November 2026 midterm elections, according to AP."
+  type: other
+
+- date: 2027-01-05
+  event: "Isra and Mi'raj, the Muslim holiday associated with Al-Aqsa in Jerusalem (tentative date; depends on the moon)."
+  type: other
+
+- date: 2027-01-07
+  event: "Orthodox Christmas (eve on 6 January), marked in Bethlehem and Jerusalem."
+  type: other
+
+- date: 2027-01-19
+  event: "Armenian Christmas in Jerusalem and Bethlehem (eve on 18 January)."
+  type: other
+
+- date: 2027-01-31
+  event: "The Israeli closure order on the Jenin, Tulkarm and Nur Shams refugee camps in the northern West Bank runs to the end of January 2027, according to OCHA; it can be extended or lifted."
+  type: other
+
+- date: 2027-01-31
+  event: "Applications close for the post of ICC Prosecutor, vacant since the Assembly of States Parties removed Karim Khan in July 2026."
+  type: other
+
+- date: 2027-02-01
+  event: "Estimate: target for the first International Stabilization Force troops, up to 500, to deploy in Gaza's Rafah sector, 'within 60 days' of 3 December 2026 according to ISF commander Maj. Gen. Jasper Jeffers. A source told the Times of Israel the pilot would likely start in January."
+  type: other
+
+- date: 2027-02-08
+  event: "Ramadan begins (tentative date; depends on the moon sighting). It ends around 9 March."
+  type: other
+
+- date: 2027-02-28
+  event: "First anniversary of the US and Israeli strikes on Iran in which Supreme Leader Ali Khamenei was killed."
+  type: other
+
+- date: 2027-03-01
+  event: "Estimate: quarterly meeting of the IAEA Board of Governors in Vienna, which reviews Iran's nuclear file (dates not yet published)."
+  type: other
+
+- date: 2027-03-05
+  event: "Estimate: last Friday of Ramadan, marked in Iran and by its allies as Quds Day. The night of 5-6 March is the likely Laylat al-Qadr, which traditionally draws large crowds to Al-Aqsa."
+  type: other
+
+- date: 2027-03-10
+  event: "Eid al-Fitr, the end of Ramadan (tentative date; eve on 9 March)."
+  type: other
+
+- date: 2027-03-21
+  event: "Palm Sunday procession in Jerusalem opens Holy Week for Western churches; Good Friday is 26 March and Easter Sunday 28 March."
+  type: other
+
+- date: 2027-03-30
+  event: "Land Day, the annual Palestinian commemoration of the 1976 protests against land expropriation."
+  type: other
+
+- date: 2027-03-31
+  event: "Legal deadline for Israel's 2027 budget if no new government has taken office after the budget was due. Once a new government is formed, the deadline becomes 31 March or 145 days after its formation, whichever is later (Basic Law: The Knesset). If the budget does not pass in time, the Knesset is dissolved and an early election follows."
+  type: other
+
+- date: 2027-04-07
+  event: "A US licence for winding down dealings with the International Criminal Court expires, following the US sanctions on the court as an institution in October 2026."
+  type: other
+
+- date: 2027-04-21
+  event: "Passover begins at sundown (seder night); the festival runs from 22 to 28 April. Jewish visits to the Temple Mount / al-Haram al-Sharif compound usually rise during the festival."
+  type: other
+
+- date: 2027-05-01
+  event: "Orthodox Holy Saturday and Holy Fire ceremony at the Church of the Holy Sepulchre in Jerusalem; Orthodox Easter Sunday is 2 May."
+  type: other
+
+- date: 2027-05-11
+  event: "Israel's Memorial Day (Yom HaZikaron), followed on 12 May by Independence Day (Yom Ha'atzmaut), by the Hebrew calendar."
+  type: other
+
+- date: 2027-05-15
+  event: "Nakba Day, the annual Palestinian commemoration of the displacement of 1948."
+  type: other
+
+- date: 2027-05-17
+  event: "Eid al-Adha (tentative date; Day of Arafah on 16 May)."
+  type: other
+
+- date: 2027-05-20
+  event: "Estimate: deadline for Israel's 2027 budget if a new government was sworn in in mid-December 2026 (145 days after its formation, not counting Jewish holidays and their eves). If the budget does not pass in time, the Knesset is dissolved and an early election follows."
+  type: other
+
+- date: 2027-05-31
+  event: "Estimate: the Board of Peace's third six-monthly report to the UN Security Council under Resolution 2803 (the first two came in May and November 2026)."
+  type: other
+
+- date: 2027-06-04
+  event: "Jerusalem Day, marking Israel's capture of East Jerusalem in 1967; the annual Israeli flag march passes through Jerusalem's Old City."
+  type: other
+
+- date: 2027-06-05
+  event: "60th anniversary of the start of the June 1967 war, known in Israel as the Six-Day War and marked by Palestinians as Naksa Day."
+  type: other
+
+- date: 2027-06-07
+  event: "Estimate: quarterly meeting of the IAEA Board of Governors in Vienna (dates not yet published)."
+  type: other
+
+- date: 2027-06-30
+  event: "Estimate: UNDOF's Golan mandate ends if the Security Council renews it for the usual six months in December 2026."
+  type: other
+
+- date: 2027-08-01
+  event: "Estimate: Hamas internal leadership elections. Al Jazeera reports that Khalil al-Hayya's term as head of the political bureau ends in 2027; no date has been announced, so this date follows the previous cycle, which chose the bureau head in August 2021."
+  type: election
+  actor: hamas
+
+- date: 2027-08-12
+  event: "Tisha B'Av, a Jewish fast day (eve on 11 August); Jewish visits to the Temple Mount / al-Haram al-Sharif compound usually peak on this day."
+  type: other
+
+- date: 2027-09-11
+  event: "Palestinian presidential and legislative elections, as set by President Abbas's decree of 10 October 2026. The PA says they could be held in the first half of 2027 if Israel allows voting in East Jerusalem and Gaza; earlier Palestinian election dates, in 2021 and 2026, were postponed."
+  type: election
+  actor: pa
+
+- date: 2027-09-13
+  event: "Estimate: IAEA Board of Governors meeting, followed by the IAEA General Conference in Vienna (dates not yet published)."
+  type: other
+
+- date: 2027-09-21
+  event: "Estimate: the UN General Assembly's high-level week and general debate open in New York."
+  type: other
+
+- date: 2027-10-01
+  event: "Rosh Hashanah, the Jewish New Year, begins at sundown (2-3 October)."
+  type: other
+
+- date: 2027-10-07
+  event: "Fourth anniversary of the 7 October 2023 attack (Gregorian date)."
+  type: other
+
+- date: 2027-10-11
+  event: "Yom Kippur (eve on 10 October), when Israel largely shuts down."
+  type: other
+
+- date: 2027-10-15
+  event: "Sukkot begins at sundown (16-22 October); Jewish visits to the Temple Mount / al-Haram al-Sharif compound usually rise during the festival."
+  type: other
+
+- date: 2027-10-23
+  event: "Shemini Atzeret / Simchat Torah in Israel, the Hebrew-calendar anniversary of the 7 October 2023 attack."
+  type: other
+
+- date: 2027-10-25
+  event: "Israel's national memorial day for those killed in the 'Swords of Iron' war that began on 7 October 2023 (Hebrew-calendar date)."
+  type: other
+
+- date: 2027-11-02
+  event: "110th anniversary of the Balfour Declaration (1917)."
+  type: other
+
+- date: 2027-11-11
+  event: "Anniversary of Yasser Arafat's death (2004). Israel's official memorial day for Yitzhak Rabin falls on the same day by the Hebrew calendar."
+  type: other
+
+- date: 2027-11-22
+  event: "Deadline for South Africa's Reply in its genocide case against Israel at the International Court of Justice; Israel's Rejoinder is due on 22 May 2029, and no hearings are scheduled."
+  type: other
+
+- date: 2027-11-24
+  event: "Estimate: quarterly meeting of the IAEA Board of Governors in Vienna (dates not yet published)."
+  type: other
+
+- date: 2027-11-29
+  event: "International Day of Solidarity with the Palestinian People, and the 80th anniversary of UN General Assembly Resolution 181 on partition (1947)."
+  type: other
+
+- date: 2027-11-30
+  event: "Estimate: the Board of Peace's fourth six-monthly report to the Security Council. The Board's and the International Stabilization Force's authorization under Resolution 2803 expires on 31 December 2027 unless the Council extends it."
+  type: other

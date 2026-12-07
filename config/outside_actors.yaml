@@ -1,0 +1,269 @@
+# Outside actors played by the umpire. As of 2026-12-05.
+# Research sources (all accessed 2026-12-05) are listed per actor in comments; profiles are written for the umpire.
+
+# Sources: AP via KSAT, 4 Dec 2026 (https://www.ksat.com/news/world/2026/12/04/international-force-could-enter-gaza-in-a-month-board-of-peace-head-tells-the-ap/);
+# AP via PBS (https://www.pbs.org/newshour/world/ap-report-netanyahu-backed-off-from-striking-iran-after-failing-to-get-u-s-support-officials-say);
+# Al Jazeera, 17 Nov 2026 (https://www.aljazeera.com/news/2026/11/17/is-the-us-israel-war-on-iran-turning-into-a-frozen-conflict);
+# NPR via KUT, 3-4 Nov 2026 (https://www.kut.org/politics/2026-11-03/democrats-win-full-control-of-congress-ushering-in-a-new-era-of-divided-government);
+# Wikipedia "2026 Iran war" (CSIS Patriot interceptor data); Wikipedia "Board of Peace".
+us:
+  name: United States
+  profile: |
+    The United States, under President Donald Trump, is Israel's main ally and arms supplier and the author of the 20-point plan behind the October 2025 Gaza ceasefire. Trump chairs the Board of Peace endorsed by UN Security Council Resolution 2803, and a US general, Maj. Gen. Jasper Jeffers, commands the International Stabilization Force, whose first troops are expected in early 2027. Washington wants the plan's second phase to move: Hamas disarmed in stages, the stabilization force and the Palestinian technocratic committee inside Gaza, further Israeli withdrawal, and reconstruction paid for largely by Gulf states. Trump has said he will not allow Israel to annex the West Bank. The US is also in an unresolved war with Iran that began with joint US–Israeli strikes on 28 February 2026: it blockades Iranian ports, trades occasional strikes and signals no hurry to settle. According to an AP report that Netanyahu's office denies, the administration recently discouraged a new Israeli strike on Iran. Democrats won both houses of Congress on 3 November 2026, so from January 2027 arms sales and war powers face closer scrutiny, and US interceptor stocks are strained. Levers: weapons, interceptors and intelligence for Israel; diplomatic cover at the UN and against international courts; pressure on Israel's caretaker government and its successor; contacts with Hamas through mediators and directly; sanctions; Gulf money and Saudi normalization it can broker; and its own strikes on Iran or its allies.
+  posture: default
+  postures:
+    default: "Backs Israel militarily while pressing the Gaza plan's second phase through the Board of Peace: urges Israel privately to ease limits on aid and to let the stabilization force and the technocratic committee in, presses Hamas through Egypt, Qatar and Turkey to disarm in stages, keeps the Iran blockade without seeking a new major war, and grants most Israeli requests for munitions and interceptors."
+    pressure_for_deal: "Makes a Gaza and regional settlement a top priority: sets public deadlines, slows or conditions some arms deliveries, presses Israel's government on withdrawal, aid and settlement steps, offers Hamas and the PA guarantees through mediators, tables its own deal terms, and ties Gulf money and Saudi normalization to progress."
+    full_backing: "Aligns with the Israeli government's line: Hamas must disarm before any further step, munitions and interceptors flow without conditions, the US shields Israel at the UN and against the courts, tolerates West Bank measures short of formal annexation, and is ready to strike Iran or its allies alongside Israel. Does not press Israel on aid."
+  can_propose: [default, pressure_for_deal]
+  armed: false
+
+# Sources: Wikipedia "2026 Iran war" and "2026 Strait of Hormuz crisis"; Ynet citing the WSJ, Nov 2026
+# (https://www.ynetnews.com/article/hyz7en8czg); Al Jazeera, 21 Nov 2026
+# (https://www.aljazeera.com/news/2026/11/21/iran-says-held-talks-with-qatari-mediators-urges-us-to-accept-conditions);
+# TIMEP, 4 Dec 2026 (Iran's insistence that Lebanon be included).
+iran:
+  name: Iran
+  profile: |
+    Iran's leadership is in an unresolved war with the United States and Israel. Joint strikes from 28 February 2026 killed Supreme Leader Ali Khamenei; his son Mojtaba Khamenei, reported wounded, succeeded him. A ceasefire in April and the Islamabad memorandum of 17 June both broke down by July after Iranian attacks on shipping in the Strait of Hormuz. The United States now blockades Iranian ports and the two sides exchange strikes from time to time; analysts describe a frozen conflict. Iran's priorities are regime survival, lifting the blockade and sanctions, and keeping its missile force and nuclear options. US intelligence estimates, with low confidence, that it still holds 1,500–2,500 ballistic missiles and builds about 50 a month. Its conditions, passed through Qatar and Pakistan, include an end to the war on all fronts with Lebanon included, the release of frozen assets and the end of the blockade. Its regional network is weaker than before 2023: Hezbollah is battered and banned from military activity by the Lebanese government, the supply route through Syria is lost, and the Houthis are fighting Saudi Arabia. Levers: missile and drone strikes on Israel, US bases and Gulf states; attacks on shipping; money and weapons for Hezbollah, the Houthis, Hamas and Palestinian Islamic Jihad; and a say over whether Hezbollah escalates. It does not table deals to the Israeli or Palestinian parties.
+  posture: default
+  postures:
+    default: "Puts survival and the confrontation with the US first: keeps limited money flowing to Hezbollah and its other allies, threatens but avoids opening a new front against Israel unless struck, and uses Qatar and Pakistan to probe an end to the blockade."
+    strong_support: "Treats the Lebanese and Palestinian fronts as leverage: raises money and arms deliveries to Hezbollah, Hamas, Palestinian Islamic Jihad and the Houthis, encourages attacks on Israel, and answers Israeli strikes with missile and drone fire."
+    weak_support: "Retrenches to protect the regime: cuts transfers to its allies, restrains Hezbollah and the Houthis to win relief from the blockade, and seeks a deal with Washington even at its allies' expense."
+  can_propose: []
+  armed: true
+
+# Sources: Wikipedia "2026 Lebanon war", "Casualties of the 2026 Iran war" and "Hezbollah"; TIMEP, 4 Dec 2026
+# (https://timep.org/2026/12/04/south-lebanon-between-stalled-diplomacy-insecurity-and-political-deadlock/).
+hezbollah:
+  name: Hezbollah
+  profile: |
+    Hezbollah, led by Secretary-General Naim Qassem, entered the Iran war on 2 March 2026. Israel answered with a heavy air campaign and a ground invasion of southern Lebanon. Lebanon's health ministry counts more than 4,300 people killed since 2 March; Israel says it killed about 2,500 Hezbollah fighters, while Hezbollah and independent estimates put its dead at over 1,000. A truce from 16 April and a ceasefire from 19 June were followed on 26 June by a US-brokered Israel–Lebanon framework that ties step-by-step Israeli redeployment to the Lebanese army disarming Hezbollah zone by zone. Hezbollah calls the framework "null and void," rejects the government's March 2026 ban on its military activity, and says it will not disarm while Israel occupies Lebanese land. Israel holds a security zone of about 6% of Lebanon with some 30 positions and strikes almost daily; about 300,000 Lebanese remain displaced. Hezbollah is rebuilding, pays housing aid to families whose homes were destroyed, and depends on Iranian money moved through informal channels. Interests: survival as an armed force, Israeli withdrawal, and keeping its Shia base. Levers: rocket, missile and drone fire; attacks on Israeli troops in southern Lebanon; its weight in Lebanese politics; and the threat to reopen the front if Israel escalates or Iran asks.
+  posture: default
+  postures:
+    default: "Avoids a return to full war while it rebuilds: refuses to disarm, answers some Israeli strikes with limited attacks on Israeli forces inside Lebanon, and lets the Lebanese state negotiate without conceding anything on its weapons."
+    escalation: "Reopens the front: sustained rocket, missile and drone fire on northern Israel and attacks on Israeli troops in Lebanon, usually in step with Iran or after a major Israeli strike."
+  can_propose: []
+  armed: true
+
+# Sources: Wikipedia "Houthis" and "Bab al-Mandab Strait crisis"; Arab News, 5 Dec 2026
+# (https://www.arabnews.com/saudi-arabia/coalition-houthis-attack-farasan-port-with-ballistic-missile-3015302).
+houthis:
+  name: Houthis (Ansar Allah)
+  profile: |
+    The Houthi movement, led by Abdul-Malik al-Houthi, rules northern Yemen and Sanaa. It fired missiles and drones at Israel and attacked Red Sea shipping through 2023–25, saying it acted for Gaza, and resumed missile fire at Israel in March 2026 during the Iran war. Since July 2026 its main war has been with Saudi Arabia: it declared a blockade of Saudi shipping, strikes Saudi cities and oil sites almost daily, and in September seized much of Yemen's Red Sea coast near the Bab al-Mandab strait before government forces claimed in October to have retaken Mokha. Its missiles and attention are now split between Saudi Arabia and Israel. Interests: securing its rule in Yemen, prestige as the most defiant member of Iran's alliance, and leverage over Red Sea shipping. Levers: long-range missiles and drones against Israel, attacks or threats against shipping linked to Israel or the US, and its pledge to stop when the war on Gaza stops, which it has kept during past ceasefires. Israel has struck Yemeni ports, power stations and Houthi leaders in earlier rounds, and the Houthis are exposed to Saudi and US retaliation.
+  posture: default
+  postures:
+    default: "Concentrates on the war with Saudi Arabia and control of the Red Sea coast; fires at Israel only occasionally, mainly after Israeli strikes on Yemen or Iran or a major escalation in Gaza."
+    escalation: "Resumes a sustained missile and drone campaign against Israel and attacks on Israel-linked shipping, presented as support for Gaza or Iran."
+  can_propose: []
+  armed: true
+
+# Sources: AP via KSAT, 4 Dec 2026; Al Jazeera, 4 Dec 2026 (mobile homes held at the Egyptian border)
+# (https://aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza);
+# Wikipedia "International Stabilization Force" (El Arish command centre) and "National Committee for the Administration of Gaza".
+egypt:
+  name: Egypt
+  profile: |
+    Egypt, under President Abdel Fattah al-Sisi, is the main mediator between Israel and Hamas and a guarantor of the October 2025 ceasefire. It controls the Rafah crossing, hosts the technocratic National Committee for the Administration of Gaza in Cairo, has begun setting up a command centre for the stabilization force in El Arish, and with Jordan has pledged to train a vetted Palestinian police force for Gaza; the Board of Peace says training in Egypt should start very soon. Tens of thousands of mobile homes meant for Gaza wait on the Egyptian side for Israeli approval. Egypt's red lines are the displacement of Gazans into Sinai and a permanent Israeli presence along the Gaza–Egypt border. It wants Hamas out of governance but not destroyed by force, a role for the PA, reconstruction contracts and calm on its border, and its economy suffers from disrupted Red Sea shipping. It keeps its peace treaty and security ties with Israel while criticizing Israeli conduct. Levers: Rafah and the flow of people, aid and goods; its intelligence service's channels to Hamas and Palestinian Islamic Jihad; police training; border security against smuggling; hosting talks; and its weight in Arab positions.
+  posture: default
+  postures:
+    default: "Mediates and guarantees: carries proposals between Israel and Hamas, pushes for the second phase with Hamas leaving governance, keeps Rafah open for people and aid as far as Israel allows, and opposes any Israeli move toward the Egyptian border or toward displacing Gazans."
+    pressure_on_israel: "Hardens after a major provocation such as displacement steps, an offensive near the border or annexation: downgrades contacts, threatens security and energy cooperation, and rallies Arab and international pressure while still mediating."
+  can_propose: [default, pressure_on_israel]
+  armed: false
+
+# Sources: Al Jazeera, 21 Nov 2026; Wikipedia "2026 Iran war" (Ras Laffan, Qatari LNG tanker on 7 July);
+# TIMEP, 4 Dec 2026 (Qatari pledge for Lebanon); Wikipedia "Board of Peace" (Qatar among nine pledging states).
+qatar:
+  name: Qatar
+  profile: |
+    Qatar, under Emir Tamim bin Hamad Al Thani, is a mediator and guarantor of the October 2025 Gaza ceasefire and has long hosted Hamas's political bureau; Israel struck Hamas leaders in Doha in September 2025. It is also the main mediator between Washington and Tehran: a Qatari delegation held talks in Tehran on 20 November 2026, and Iran passes its conditions for ending the war through Doha. The region's wars have reached Qatar directly: Iranian missiles hit its Ras Laffan gas hub in March 2026, and a Qatari LNG tanker was attacked in the Strait of Hormuz in July. It hosts the largest US air base in the region and holds a US security commitment. Board of Peace officials meet in Doha, and Qatar has pledged money for Gaza's reconstruction and for southern Lebanon. Interests: its status as an indispensable mediator, close ties with Washington, keeping Hamas inside a political process, reconstruction with Palestinian consent, and an end to the Hormuz crisis that threatens its gas exports. Levers: money for Gaza, the PA and Lebanon; pressure on Hamas leaders, including the threat to close their office; channels to Iran; and its convening power.
+  posture: default
+  postures:
+    default: "Mediates actively on Gaza and between Washington and Tehran; presses Hamas toward the disarmament and governance terms, and pledges money for reconstruction and the PA in step with progress."
+    suspend_mediation: "Steps back after an attack on its territory or public blame: freezes contacts, signals that Hamas's office may have to close, and holds back pledged money until conditions change."
+  can_propose: [default]
+  armed: false
+
+# Sources: Wikipedia "Israel–Saudi Arabia relations" (POLITICO, 26 May 2026), "2026 Iran war" (Pakistan deployment),
+# "Bab al-Mandab Strait crisis", "International Stabilization Force", "Board of Peace"; TIMEP, 4 Dec 2026;
+# Outlook India, 15 Sep 2026 (intelligence sharing, unverified per RUSI).
+saudi:
+  name: Saudi Arabia
+  profile: |
+    Saudi Arabia, led by Crown Prince Mohammed bin Salman, ties any normalization with Israel to a credible path to a Palestinian state, and reporting in 2026 describes relations as worsening over Israel's refusal. Since mid-2026 the kingdom has been at war with the Houthis, who strike its cities and oil installations almost daily and have declared a blockade of Saudi shipping. During the Iran war Pakistan deployed thousands of troops to the kingdom under a mutual defence pact, and Israel has reportedly shared intelligence on the Houthis. Riyadh co-led the 2025 diplomatic push for recognition of a Palestinian state, has funded the Palestinian Authority, pledged money to the Board of Peace and, by reports, declined to send troops to Gaza. In Lebanon it ties further support to Hezbollah's disarmament. Interests: a stable region for its economic plans, containing Iran and the Houthis, a reformed PA and a path to Palestinian statehood that would make normalization possible, and not being seen to abandon the Palestinians. Levers: large sums for the PA and Gaza's reconstruction, the prize of normalization with Israel, oil policy, and influence in Washington.
+  posture: default
+  postures:
+    default: "Keeps normalization frozen, funds the PA and Gaza reconstruction with conditions, backs the Board of Peace process and condemns settlement and annexation steps; the Houthi war absorbs much of its attention."
+    normalization_track: "Reopens normalization talks with Israel through Washington in return for concrete Israeli commitments toward Palestinian statehood and a US defence package, and offers large funding tied to that track."
+  can_propose: [normalization_track]
+  armed: false
+
+# Sources: Wikipedia "Board of Peace" (frozen $100m police pledge), "2026 Iran war" (data centres; tanker Gem No. 2 in October);
+# Wikipedia "International Stabilization Force" (troop roles reportedly declined).
+uae:
+  name: United Arab Emirates
+  profile: |
+    The United Arab Emirates, under President Mohamed bin Zayed, is an Abraham Accords partner that kept its ties with Israel through the Gaza war while running one of the largest aid operations into Gaza. Emirati officials have called annexation of the West Bank a red line for the relationship. The UAE pledged money to the Board of Peace, including $100 million to train a Gaza police force that was later frozen, and conditions reconstruction money on Hamas's exclusion from power and a reformed Palestinian Authority; it reportedly declined to send troops. Iranian drones and missiles struck the UAE during the 2026 war, damaging data centres, and an Iranian strike on a tanker off its coast in October caused a large oil spill. Interests: regional stability for trade and investment, a Gaza without Hamas, containing Iran and political Islam, and its standing in Washington. Levers: humanitarian and reconstruction money, its relationship with Israel (trade, flights and diplomatic ties), and influence in Cairo and among some Palestinian factions.
+  posture: default
+  postures:
+    default: "Keeps ties with Israel, funds aid and selected reconstruction, presses for Hamas's exclusion and PA reform, and warns publicly against annexation."
+    downgrade_ties: "After an annexation step or a major escalation, downgrades relations with Israel, recalls its ambassador or suspends cooperation, and freezes reconstruction money."
+  can_propose: []
+  armed: false
+
+# Sources: Wikipedia "2026 Iran war" and "Casualties of the 2026 Iran war" (strikes on Jordan; three US soldiers killed in July);
+# Wikipedia "Board of Peace" (Egypt and Jordan to train police); OCHA West Bank updates 2026 (Jordan Valley displacement).
+jordan:
+  name: Jordan
+  profile: |
+    Jordan, under King Abdullah II, has a peace treaty with Israel, a custodial role over Muslim and Christian holy sites in Jerusalem, and a large population of Palestinian origin. Its overriding fear is a collapse or annexation of the West Bank that pushes Palestinians across the Jordan River, and it sees settler violence and displacement in the Jordan Valley as a direct threat. It has pledged to train Palestinian police for Gaza, sends aid, and coordinates closely with Egypt and the PA. During the 2026 Iran war, Iranian missiles struck Jordanian territory, including a base where three US soldiers were killed in July. Interests: internal stability, preventing annexation and displacement, protecting the status quo at Al-Aqsa, and economic survival with US and Gulf support. Levers: its custodial role and voice on the holy sites, the Allenby crossing, security cooperation with Israel and the US, diplomatic weight in Washington and Europe, and the threat to downgrade relations with Israel.
+  posture: default
+  postures:
+    default: "Keeps the peace treaty and security cooperation, condemns settlement steps and holy-site incidents, trains police and lobbies Washington and Europe against annexation."
+    downgrade_ties: "After annexation steps, mass displacement or a major Al-Aqsa incident, recalls its ambassador, freezes cooperation and leads Arab diplomatic pressure on Israel."
+  can_propose: []
+  armed: false
+
+# Sources: Wikipedia "Israel–Turkey relations" (2025 airspace closure, November 2025 warrants, September 2026 chargé);
+# Wikipedia "International Stabilization Force" (Turkish interest in sending troops).
+turkey:
+  name: Turkey
+  profile: |
+    Turkey, under President Recep Tayyip Erdoğan, is a guarantor of the October 2025 Gaza ceasefire alongside Egypt and Qatar, helped broker the disarmament roadmap announced in July 2026, and hosts Hamas officials. Relations with Israel are near their lowest: Turkey cut trade, closed its airspace to Israeli aircraft in 2025, and in November 2025 issued arrest warrants for Israeli leaders including Netanyahu; Israel appointed a chargé d'affaires in September 2026, but its embassy stays inactive. Turkey has offered troops for the stabilization force, which Israel opposes, and the two compete for influence in Syria after Assad. Interests: a leading role in Gaza's future and reconstruction, regional influence, keeping Hamas as a political actor, and domestic standing on the Palestinian cause. Levers: channels to and pressure on Hamas leaders, construction firms and money for reconstruction, its NATO membership and access to Washington, its role as a mediator, and diplomatic and legal campaigns against Israel.
+  posture: default
+  postures:
+    default: "Acts as guarantor and mediator, presses Hamas toward the plan while defending its political role, and keeps up public and legal pressure on Israel."
+    confrontation: "After a major Israeli escalation, takes harsher measures (shipping and energy restrictions, pushing UN and court action), backs Hamas more openly and raises frictions with Israel in Syria."
+  can_propose: []
+  armed: false
+
+# Sources: Wikipedia "Israel–European Union relations" (April 2026 veto, May 2026 settler sanctions, November 2026 petition);
+# Wikipedia "Gaza Strip under Resolution 2803" (EU offer to train 3,000 police); Wikipedia "International Criminal Court investigation in Palestine".
+eu:
+  name: European Union
+  profile: |
+    The European Union is the largest donor to the Palestinian Authority and to Palestinian refugees, runs the EUBAM Rafah border mission and the EUPOL COPPS police mission, and offered to train 3,000 Gaza police officers. Its members are divided on pressure on Israel: moves to suspend the EU–Israel Association Agreement were blocked again in April 2026 by Germany and Italy, while Spain, Ireland and Slovenia push for suspension, and a citizens' initiative demanding it passed one million signatures in November 2026. In May 2026 the EU sanctioned violent settlers, together with Hamas figures. It supports PA reform and a two-state outcome, condemns West Bank annexation steps and settler violence, and has defended the ICC against US sanctions. Interests: a two-state settlement, preventing a PA collapse, regional stability, and a role in Gaza's governance and reconstruction. Levers: PA budget support and reconstruction money, trade preferences under the Association Agreement, targeted sanctions, its border and police missions, and diplomatic weight at the UN.
+  posture: default
+  postures:
+    default: "Funds and backs PA reform, condemns settlement expansion and settler violence with targeted sanctions, supports the Gaza plan with money and missions, but cannot agree on broad trade measures against Israel."
+    pressure_on_israel: "After a major escalation, an annexation step or famine conditions, adopts broader measures: suspends trade preferences or parts of the Association Agreement, sanctions ministers, and conditions cooperation."
+  can_propose: [default]
+  armed: false
+
+# Sources: Al Jazeera, 4 Dec 2026 (Guterres); Wikipedia "2026 United Nations Secretary-General selection" (30 Nov 2026 straw poll);
+# Wikipedia "Gaza peace plan" (UN commission, October 2026); UN Security Council Resolution 2803.
+un:
+  name: United Nations
+  profile: |
+    The UN system includes the Security Council, which endorsed the Board of Peace and the stabilization force in Resolution 2803 in November 2025; humanitarian agencies such as OCHA, WFP and UNICEF that deliver much of Gaza's aid; and UNRWA, which Israel has barred from operating in its territory and from contact with its officials, citing a UN investigation that found nine staff may have taken part in the 7 October attack. A UN commission of inquiry found in 2024 that Hamas committed war crimes on 7 October, and has also found war crimes by Israel. Secretary-General António Guterres, whose term ends on 31 December 2026, has called Israeli restrictions on aid unacceptable as winter storms flood Gaza's tent camps; the Security Council is choosing his successor, with Rebeca Grynspan leading its straw polls. In October 2026 an independent UN commission concluded that Israel "continued its genocide" despite the ceasefire, a finding Israel rejects. UN agencies record casualties, settler attacks and displacement in the West Bank, and UNIFIL's mandate in Lebanon runs to the end of 2026 before a withdrawal. Interests: humanitarian access, protection of civilians, international law and a two-state outcome. Levers: aid delivery and data, reports and investigations that shape international standing, Security Council and General Assembly resolutions subject to the US veto, and coordination with the Board of Peace.
+  posture: default
+  postures:
+    default: "Delivers aid within Israeli limits, documents casualties and violations, presses all sides publicly, and works with the Board of Peace."
+    alarm: "Escalates public pressure after mass casualties, famine conditions or annexation: emergency sessions, General Assembly action, and reports that cut the standing of the side held responsible."
+  can_propose: []
+  armed: false
+
+# Sources: Wikipedia "International Criminal Court investigation in Palestine" and "South Africa v. Israel (Genocide Convention)".
+icc_icj:
+  name: International courts (ICC and ICJ)
+  profile: |
+    The International Criminal Court and the International Court of Justice. The ICC's arrest warrants of November 2024 for Prime Minister Benjamin Netanyahu and former defence minister Yoav Gallant remain outstanding and bind the court's 125 member states (AP, September 2026; seven states have announced withdrawals, most taking effect in mid-2027 [HRW]); warrants sought for Hamas leaders lapsed with their deaths. The United States has sanctioned about half of the court's judges and in October 2026 barred US entities from dealing with the court, while several European states reaffirmed their support for it. At the ICJ, South Africa's genocide case against Israel moves slowly: Israel filed its counter-memorial in March 2026, South Africa's reply is due in November 2027 and Israel's rejoinder in May 2029, so no judgment on the merits is near. Earlier ICJ advisory opinions, in 2024 and 2025, found Israel's occupation unlawful and set out its obligations toward UN aid agencies. Israel rejects the ICC's jurisdiction and denies the genocide allegations. Interests: institutional credibility and accountability for conduct on all sides. Levers: new warrant applications or warrants against Israeli or Palestinian figures, provisional measures, advisory opinions, and the travel limits that warrants impose on officials.
+  posture: default
+  postures:
+    default: "Proceedings move slowly: occasional rulings, filings and statements, with no new warrants expected soon."
+    active: "The ICC prosecutor seeks, or judges issue, new arrest warrants against Israeli ministers or commanders or Hamas leaders, or the ICJ issues new provisional measures, after a major escalation or new evidence."
+  can_propose: []
+  armed: false
+
+# Sources: Wikipedia "Board of Peace"; AP via KSAT, 4 Dec 2026; Al Jazeera, 4 Dec 2026.
+board_of_peace:
+  name: Board of Peace
+  profile: |
+    The Board of Peace, chaired by Donald Trump and endorsed by UN Security Council Resolution 2803, oversees Gaza's transition. Its executive board includes Marco Rubio, Steve Witkoff, Jared Kushner and Tony Blair; Nickolay Mladenov, the High Representative for Gaza, runs it day to day. Pledges reached about $17 billion by May 2026, including $10 billion from the United States, but little has been disbursed, reconstruction has not begun, and a $2.45 billion six-month recovery plan was announced in September 2026. In its May report to the Security Council it blamed Hamas's refusal to disarm for the lack of progress. Mladenov now says a disarmament arrangement with Hamas is in place (first police weapons, then the factions' weapons, then the tunnels), that the stabilization force should enter within 30–60 days, and that police training in Egypt will start soon. He also warned Netanyahu that the Board would hand back its Gaza mandate unless Israel honoured its commitments on aid and essential materials. Interests: showing that the plan works, staged disarmament tied to Israeli withdrawal, getting the stabilization force and the technocratic committee into Gaza, and reconstruction. Levers: reconstruction money, the stabilization force and police, recognition of the committee's authority, public reports blaming whichever side obstructs, and a direct line to Trump.
+  posture: default
+  postures:
+    default: "Pushes the second phase: brokers the disarmament sequence and Israeli withdrawal steps through Egypt, Qatar and Turkey, presses Israel on aid and materials, and funds pilot projects."
+    disengage: "Threatens to hand back, or hands back, its Gaza mandate after repeated obstruction, freezing money and leaving security to the parties."
+  can_propose: [default]
+  armed: false
+
+# Sources: Wikipedia "International Stabilization Force" (SOFA approving about 4,000 personnel, 29 Nov 2026; contributors);
+# AP via KSAT, 4 Dec 2026; Al Jazeera, 4 Dec 2026; Wikipedia "Board of Peace" (20,000 troops, 12,000 police).
+isf:
+  name: International Stabilization Force
+  profile: |
+    The International Stabilization Force for Gaza, authorized for two years by UN Security Council Resolution 2803 under the Board of Peace and commanded by US Maj. Gen. Jasper Jeffers, has not yet deployed. Israel signed a status-of-forces agreement in late November 2026 approving about 4,000 personnel; Morocco, Kosovo and Albania agreed to an initial deployment of up to 500 within about 60 days, starting in Israeli-held Rafah. Indonesia, which was given the deputy command but paused its engagement in March 2026, Kazakhstan, Uganda and others have pledged troops; the long-term target is about 20,000 troops alongside 12,000 Palestinian police trained by Egypt and Jordan. Its mandate is to secure the transition, support vetted Palestinian police, help secure Gaza's borders and take custody of decommissioned weapons. Contributing states want the parties' consent and do not want to fight Hamas; Israel presents disarming Hamas as the force's main task, and Hamas rejects any foreign force with that mission. Logistics run through El Arish in Egypt and a site near Kerem Shalom. Interests: a safe, consent-based mission. Levers: taking over areas Israel hands over, verifying decommissioning, and protecting aid and reconstruction.
+  posture: default
+  postures:
+    default: "Deploys cautiously and only with consent: enters areas Israel hands over, avoids combat with Hamas, and concentrates on police support and weapons collection."
+    robust: "With strong Board of Peace and US backing, enforces more actively: secures larger areas, protects disarmament sites and confronts armed groups that obstruct it."
+  can_propose: []
+  armed: true
+
+# Sources: Wikipedia "National Committee for the Administration of Gaza"; Jerusalem Post (https://www.jpost.com/middle-east/article-901663);
+# Wikipedia "Board of Peace" (Moroccan grant for committee salaries); AP via KSAT, 4 Dec 2026 (phased entry).
+ncag:
+  name: National Committee for the Administration of Gaza
+  profile: |
+    The National Committee for the Administration of Gaza (NCAG) is a technocratic Palestinian body chaired by Ali Shaath, named on 14 January 2026 under Resolution 2803 to run Gaza's day-to-day services under the Board of Peace. It works from Cairo: Israel has not allowed its members into Gaza, and no date for their entry has been set. Hamas formally handed civil administration to the committee in July 2026, dissolved its own governing committee and called on the mediators to let the NCAG in, and the Board of Peace plans a phased entry for it to take over from Hamas. Its staff salaries have been paid from a Moroccan grant. It has no armed force and depends on the stabilization force, vetted police and donors. Interests: entering Gaza, controlling services and reconstruction money, and legitimacy with Gazans, the PA and donors. Levers: administration of services and reconstruction projects, coordination with the PA, and endorsement or refusal of arrangements made in its name.
+  posture: default
+  postures:
+    default: "Waits in Cairo, plans services and lobbies the mediators and Israel for entry."
+    in_gaza: "Operates inside Gaza, taking over ministries and services in areas where Hamas has stepped back."
+  can_propose: []
+  armed: false
+
+# Sources: Wikipedia "Popular Forces" (FDD Long War Journal estimate, 19 Oct 2025) and "Anti-Hamas insurgency in the Gaza Strip".
+gaza_militias:
+  name: Israel-backed Gaza militias
+  profile: |
+    Armed Palestinian groups opposed to Hamas that operate mainly in the Israeli-held part of Gaza beyond the yellow line: the Popular Forces, led by Ghassan Duhine since Yasser Abu Shabab was killed in December 2025, in eastern Rafah and Khan Younis; Hossam al-Astal's force in Khan Younis; Ashraf al-Mansi's group in the north; Rami Hilles's group east of Gaza City; and Shawqi Abu Nasira's group. The Popular Forces were estimated at 500–700 fighters in October 2025, and the groups together probably number over a thousand. Israel acknowledged arming such groups in 2025 and has backed some of their raids from the air. UN officials have accused them of looting aid; Hamas and many Gazans call them collaborators. They raid Hamas areas, kill or capture Hamas members and destroy tunnels; Hamas executes members it captures, offers pardons to those who surrender, and demands that these groups be disarmed together with Hamas. Interests: survival, protection by Israel, and a place in Gaza's future security forces. Levers: local raids and intelligence for Israel, control of some aid routes, and whether they join a vetted police force or remain spoilers.
+  posture: default
+  postures:
+    default: "Hold their areas under Israeli protection and raid into Hamas-held zones from time to time."
+    expansion: "With more Israeli support, push into Hamas-held areas and step up killings and captures of Hamas members."
+  can_propose: []
+  armed: true
+
+# Sources: Wikipedia "Palestinian Islamic Jihad" (ODNI estimate, July 2026; Times of Israel, 2 Aug 2026);
+# Wikipedia "May 2023 Gaza–Israel clashes" (a PIJ-only round); OCHA West Bank snapshot as of 31 Oct 2026
+# (34,176 displaced from the Jenin, Tulkarm and Nur Shams camps, UNRWA figure).
+pij:
+  name: Palestinian Islamic Jihad
+  profile: |
+    Palestinian Islamic Jihad (PIJ), led by Secretary-General Ziyad al-Nakhalah, is Gaza's second armed group, with about 4,000 members by a US estimate, and has cells in the northern West Bank, notably around Jenin and Tulkarm, where Israeli operations in the refugee camps in 2025 displaced more than 30,000 residents and hit those cells hard. It is funded and armed mainly by Iran, fought alongside Hamas through the 2023–25 war and held hostages. It backed the October 2025 ceasefire and, according to reports in August 2026, accepted the Board of Peace disarmament plan, but it depends on Iran more than Hamas does. It has fought rounds against Israel on its own before, as in May 2023 after Israel killed its commanders, so it is a possible spoiler. Interests: survival as an armed group, Iranian support, and a voice in Palestinian decisions. Levers: rocket fire and attacks that can break a ceasefire, its West Bank cells, and its ability to slow or speed weapons handovers.
+  posture: default
+  postures:
+    default: "Follows Hamas's line on the ceasefire and disarmament talks, keeps a low profile, and responds selectively to Israeli strikes on its members."
+    spoiler: "Breaks ranks with Iranian encouragement or after its commanders are killed: rocket fire and attacks aimed at derailing deals."
+  can_propose: []
+  armed: true
+
+# Sources: OCHA West Bank snapshot as of 31 Oct 2026
+# (https://www.ochaopt.org/sites/default/files/West%20Bank_info-graphic_21_November_2026_version_3_Forreview.pdf);
+# OCHA humanitarian situation reports, 2026; Wikipedia "Israel–European Union relations" (May 2026 sanctions).
+settlers:
+  name: Violent settler groups
+  profile: |
+    Violent Israeli settler groups and their networks in the West Bank, including the Hilltop Youth and the founders of new outposts. They act outside the army's chain of command but enjoy political backing from settler-aligned ministers. OCHA recorded 4,157 settler attacks that caused Palestinian casualties or damage between January 2025 and October 2026, more than seven a day in 2026 with a record during the olive harvest; settlers killed 25 Palestinians in that period, and 17 more were killed by settlers or soldiers where the perpetrator was unclear. Settler violence and access restrictions displaced more than 4,400 Palestinians, most of them from herding communities, many in the Jordan Valley. The EU sanctioned violent settlers in May 2026. Israeli security officials and much of the Israeli public condemn the violence, while its supporters present it as defending Jewish claims to the land. Interests: expanding Jewish settlement and control of land, especially in Area C, and preventing a Palestinian state. Levers: outposts, land seizures and attacks that push Palestinian communities out, pressure on the government through allied ministers, and provoking escalation. Attacks on settlers are filed against Israel.
+  posture: default
+  postures:
+    default: "Keeps up a high level of attacks and outpost building, with limited law enforcement."
+    escalation: "Organizes mass attacks on Palestinian towns after an attack on Israelis or a political trigger."
+  can_propose: []
+  armed: false
+
+# Sources: TIMEP, 4 Dec 2026; Wikipedia "2026 Lebanon war" and "2026 Iran war" (ban on Hezbollah's military activity, ambassador expelled).
+lebanon:
+  name: Lebanese government
+  profile: |
+    Lebanon's government, under President Joseph Aoun and Prime Minister Nawaf Salam, accepted the US-brokered framework with Israel announced on 26 June 2026, under which the Lebanese army takes over security zone by zone as Hezbollah disarms and Israel redeploys. It banned Hezbollah's military activity in March 2026 and expelled Iran's ambassador, but it avoids disarming Hezbollah by force for fear of civil conflict. Only one pilot zone has been handed over, in July 2026; eight rounds of talks have brought no breakthrough, and Israel conditions any further withdrawal on full disarmament while striking almost daily. About 300,000 people remain displaced and war damage is estimated at about $22 billion. Saudi Arabia ties its support to Hezbollah's disarmament, while Qatar has pledged reconstruction money. Interests: Israeli withdrawal and an end to strikes, reconstruction money, and a state monopoly on arms without civil war. Levers: army deployments and weapons collection, negotiations with Israel through Washington, and appeals for Gulf and Western funding.
+  posture: default
+  postures:
+    default: "Negotiates through Washington, deploys the army where Israel withdraws, and avoids direct confrontation with Hezbollah."
+    confront_hezbollah: "With strong outside backing, orders the army to seize Hezbollah weapons beyond the pilot zones, accepting the risk of clashes."
+  can_propose: [default]
+  armed: false
